@@ -18,27 +18,31 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 52,
-  "total_usd_mn": 1309.03,
+  "deal_count": 55,
+  "total_usd_mn": 1395.05,
   "top_rounds": [
    [
     "Undisclosed",
-    24
+    25
    ],
    [
     "Seed",
     7
    ],
    [
-    "Series B",
-    5
+    "Series A",
+    6
    ],
    [
-    "Series A",
+    "Series B",
     5
    ]
   ],
   "top_investors": [
+   [
+    "Z47",
+    3
+   ],
    [
     "Peak XV Partners",
     3
@@ -49,10 +53,6 @@
    ],
    [
     "SMBC Asia Rising Fund",
-    2
-   ],
-   [
-    "Z47",
     2
    ],
    [
@@ -68,7 +68,7 @@
     2
    ],
    [
-    "Angel One",
+    "Vertex Ventures",
     1
    ]
   ]
@@ -92,24 +92,24 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 153,
-  "total_usd_mn": 2097.24,
+  "deal_count": 159,
+  "total_usd_mn": 2200.11,
   "top_rounds": [
    [
     "Seed",
-    38
+    39
    ],
    [
     "Series A",
-    31
+    33
    ],
    [
     "Undisclosed",
-    22
+    23
    ],
    [
     "Pre-Seed",
-    20
+    21
    ]
   ],
   "top_investors": [
@@ -118,11 +118,11 @@
     12
    ],
    [
-    "Shastra VC",
-    5
+    "Peak XV Partners",
+    6
    ],
    [
-    "Peak XV Partners",
+    "Shastra VC",
     5
    ],
    [
@@ -138,11 +138,11 @@
     4
    ],
    [
-    "IvyCap Ventures",
+    "All In Capital",
     3
    ],
    [
-    "Speciale Invest",
+    "IvyCap Ventures",
     3
    ]
   ]
@@ -237,7 +237,7 @@
   "top_rounds": [
    [
     "Undisclosed",
-    22
+    21
    ],
    [
     "Seed",
@@ -380,12 +380,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 44,
-  "total_usd_mn": 354.57,
+  "deal_count": 45,
+  "total_usd_mn": 354.85,
   "top_rounds": [
    [
     "Seed",
-    10
+    11
    ],
    [
     "Series A",
@@ -454,12 +454,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 12,
-  "total_usd_mn": 73.06,
+  "deal_count": 13,
+  "total_usd_mn": 74.19,
   "top_rounds": [
    [
     "Pre-Seed",
     3
+   ],
+   [
+    "Debt",
+    2
    ],
    [
     "Bridge",
@@ -468,10 +472,6 @@
    [
     "Seed",
     2
-   ],
-   [
-    "Series A",
-    1
    ]
   ],
   "top_investors": [
@@ -972,8 +972,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 39,
-  "total_usd_mn": 561.76,
+  "deal_count": 40,
+  "total_usd_mn": 575.76,
   "top_rounds": [
    [
     "Undisclosed",
@@ -984,12 +984,12 @@
     9
    ],
    [
-    "Series B",
+    "Series A",
     6
    ],
    [
-    "Series A",
-    5
+    "Series B",
+    6
    ]
   ],
   "top_investors": [
@@ -1022,7 +1022,7 @@
     2
    ],
    [
-    "Rainmatter",
+    "Crane Ventures",
     1
    ]
   ]

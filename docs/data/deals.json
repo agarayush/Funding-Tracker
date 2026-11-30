@@ -1,5 +1,338 @@
 [
  {
+  "id": "69af361f7625",
+  "date": "2026-11-30",
+  "company": "Ripik.ai",
+  "company_brief": "Ripik.ai is an Indian Industrial AI startup. Founded in 2022, Ripik.ai develops AI solutions for manufacturing industries such as steel, cement and mining.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "Indian Industrial AI startup",
+  "round": "Series B",
+  "amount_text": "$14 Million",
+  "amount_usd_mn": 14.0,
+  "amount_inr_cr": 123.2,
+  "lead_investors": [
+   "Gaja Capital"
+  ],
+  "investors": [
+   "Force Ventures"
+  ],
+  "city": "Delhi",
+  "use_of_funds": "improve its Vision AI technology, expand into digital twins and robotics, and reach more customers in India and international markets",
+  "headline": "Ripik.ai Secures $14 Million in Series B Round to Expand Industrial AI Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/ripikai-secures-14-million-in-series-b-round-to-expand-industrial-ai-business-12852650"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/physical-ai-startup-ripikai-raises-14-million-led-by-gaja-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "fc47bde3a0dc",
+  "date": "2026-11-30",
+  "company": "Astrobase Space Technologies",
+  "company_brief": "Astrobase Space Technologies is a SpaceTech startup founded by CoinDCX co-founder Neeraj Khandelwal and former ISRO rocket propulsion scientist Devakumar Thammisetty. Founded in 2024, Astrobase is developing reusable launch vehicles and advanced rocket propulsion technologies to provide more affordable and reliable access to space.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "SpaceTech startup",
+  "round": "Series A",
+  "amount_text": "$75 Million",
+  "amount_usd_mn": 75.0,
+  "amount_inr_cr": 660.0,
+  "lead_investors": [
+   "Peak XV Partners"
+  ],
+  "investors": [
+   "Stargazer Fund",
+   "All In Capital"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "develop medium-lift reusable rockets and expand its manufacturing, testing and launch infrastructure in India",
+  "headline": "Astrobase Space Technologies Raises $75 Million in Series A Funding from Peak XV Partners and Others",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/astrobase-space-technologies-raises-75-million-in-series-a-funding-from-peak-xv-partners-and-others-12852340"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "15622837fcdf",
+  "date": "2026-11-26",
+  "company": "XEBO.ai",
+  "company_brief": "Founded in 2017 by Yash Sultania and Anand Nigam, XEBO is an AI-native experience management platform that converts customer and employee feedback into decision-ready insights.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$10.5M",
+  "amount_usd_mn": 10.5,
+  "amount_inr_cr": 92.4,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "XEBO.ai bags $10.5M funding from Emirates Growth Fund",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/xeboai-bags-10-million-funding-from-emirates-growth-fund"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "eec40efe028b",
+  "date": "2026-11-26",
+  "company": "Vegapay",
+  "company_brief": "It comprised primary and secondary components, with more than 40 employees getting an opportunity to sell a portion of their vested employee stock ownership plans (ESOPs).",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$10M",
+  "amount_usd_mn": 10.0,
+  "amount_inr_cr": 88.0,
+  "lead_investors": [
+   "Vertex Ventures",
+   "Prosus"
+  ],
+  "investors": [
+   "Eximius Ventures"
+  ],
+  "city": "",
+  "use_of_funds": "onboard more banks onto its Credit Line on UPI platform, introduce secured credit lines backed by fixed deposits, gold and mutual funds, and expand its credit card, prepaid card and forex card program",
+  "headline": "Vegapay raises $10M in Series A round co-led by Vertex Ventures, Prosus",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/vegapay-raises-10m-in-series-a-round-co-led-by-vertex-ventures-prosus"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "fc0d57e8f08f",
+  "date": "2026-11-26",
+  "company": "OSSO",
+  "company_brief": "OSSO is a Gurugram-based orthopaedic healthcare startup. Founded in 2025 by Kunal Kishore Dhawan and Avani Shukla, OSSO provides orthopaedic treatment and rehabilitation services through a single platform.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "Gurugram-based orthopaedic healthcare startup",
+  "round": "Seed",
+  "amount_text": "Rs 2.5 Crore",
+  "amount_usd_mn": 0.284,
+  "amount_inr_cr": 2.5,
+  "lead_investors": [],
+  "investors": [
+   "Sahil Jindal",
+   "Blume Founders Fund also participated"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "improve its healthcare services, strengthen its medical team and expand its presence across the National Capital Region (NCR)",
+  "headline": "OSSO Raises Rs 2.5 Crore in Extended Seed Funding to Expand Orthopaedic Healthcare Services",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/osso-raises-rs-25-crore-in-extended-seed-funding-12842072"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "6ca5c6757caa",
+  "date": "2026-11-26",
+  "company": "Green Aero",
+  "company_brief": "Founded in 2023 by Dr Prithwish Kundu, Green Aero is a deep-tech startup focused on building jet engines and aircraft technology.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "aerospace and defence startup developing jet engines, milita",
+  "round": "Series A",
+  "amount_text": "$14 Million",
+  "amount_usd_mn": 14.0,
+  "amount_inr_cr": 123.2,
+  "lead_investors": [
+   "Crane Ventures"
+  ],
+  "investors": [
+   "Antler India",
+   "Rebalance also took part"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "develop more powerful jet engines, expand its testing facilities and speed up the development of autonomous combat drones and collaborative combat aircraft in India",
+  "headline": "Green Aero Raises $14 Million Series A Funding to Develop Jet Engines and Combat Drones",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/green-aero-raises-14-million-series-a-funding-to-develop-jet-engines-and-combat-drones-12842225"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/green-aero-raises-usd-14m-as-india-pushes-for-indigenous-jet-propulsion"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "61074d058f35",
+  "date": "2026-11-26",
+  "company": "Finnable",
+  "company_brief": "Founded in 2015 by Amit Arora and Nitain Gupta, Finnable is a digital lending platform that mainly provides loans to salaried professionals.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series C",
+  "amount_text": "₹405 Crore",
+  "amount_usd_mn": 46.023,
+  "amount_inr_cr": 405.0,
+  "lead_investors": [
+   "Z47",
+   "TVS Capital"
+  ],
+  "investors": [
+   "MEMG Family Office"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "grow its lending business and expand across different loan products",
+  "headline": "Finnable Raises ₹405 Crore in Series C Round from Bharat Value Fund, Kamath Brothers and Others",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/finnable-raises-405-crore-in-series-c-round-from-bharat-value-fund-kamath-brothers-and-others-12842573"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "5e9bd30358f6",
+  "date": "2026-11-26",
+  "company": "Capri Global",
+  "company_brief": "Capri Global is a retail-focused non-banking financial company (NBFC). The fundraise will support Capri Global's MSME lending business and expand access to credit for businesses across India.",
+  "sector": "Fintech",
+  "sub_sector": "retail-focused non-banking financial company (NBFC)",
+  "round": "Undisclosed",
+  "amount_text": "$30M",
+  "amount_usd_mn": 30.0,
+  "amount_inr_cr": 264.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "micro, small and medium enterprises (MSMEs), as well as supporting the company’s growth opportunities",
+  "headline": "Capri Global raises $30M in bonds from BlueOrchard Microfinance",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/capri-global-raises-30-million-in-bonds-from-blueorchard-microfinance"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "437f6dd48035",
+  "date": "2026-11-25",
+  "company": "Vidyakul",
+  "company_brief": "Vidyakul is an Indian learning platform for students studying in Hindi and other regional languages. The company also plans to improve its AI-powered tools that answer students' questions and provide learning support in Hindi.",
+  "sector": "Edtech",
+  "sub_sector": "Indian learning platform for students studying in Hindi and ",
+  "round": "Debt",
+  "amount_text": "₹10 Crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "improve its courses, tests and learning support for students across India",
+  "headline": "Vidyakul Raises ₹10 Crore in Debt Funding from Michael &amp; Susan Dell Foundation",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/vidyakul-raises-10-crore-in-debt-funding-from-michael-susan-dell-foundation-12839749"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "8677be230640",
+  "date": "2026-11-25",
+  "company": "Lakshya Aerotech",
+  "company_brief": "Lakshya Aerotech is an Indian deeptech startup that develops autonomous systems and Physical Intelligence technology. Founded in 2025 by Lokesh Popuri, Lakshya Aerotech develops technology that helps machines understand their surroundings and make decisions on their own.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "Indian deeptech startup",
+  "round": "Seed",
+  "amount_text": "Rs 2.5 Crore",
+  "amount_usd_mn": 0.284,
+  "amount_inr_cr": 2.5,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "support its research, improve its engineering facilities, develop new products and expand its manufacturing work in India",
+  "headline": "Lakshya Aerotech Raises Rs 2.5 Crore Seed Funding from Samkhyaa Group Promoter Santosh Kumar",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/lakshya-aerotech-raises-rs-25-crore-seed-funding-12840444"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "7d3c8feb2fb3",
+  "date": "2026-11-24",
+  "company": "Lawvek",
+  "company_brief": "Lawvek uses artificial intelligence to check vendor bills, contracts and service records.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Pre-Seed",
+  "amount_text": "$550K",
+  "amount_usd_mn": 0.55,
+  "amount_inr_cr": 4.84,
+  "lead_investors": [
+   "Neon Fund"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "reach more business customers and improve its platform, which helps companies find and recover money they may have lost through vendor billing mistakes",
+  "headline": "Lawvek Raises $550K in Pre-Seed Round Led by Neon Fund to Expand AI Platform",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/lawvek-raises-550k-in-pre-seed-round-led-by-neon-fund-to-expand-ai-platform-12838222"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "e90d1974d8e2",
+  "date": "2026-11-24",
+  "company": "Cosine Robots",
+  "company_brief": "It also plans to hire more engineers, improve its technology and expand its range of robotic actuators.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 22.36 Crore",
+  "amount_usd_mn": 2.541,
+  "amount_inr_cr": 22.36,
+  "lead_investors": [
+   "Avaana Capital"
+  ],
+  "investors": [
+   "WEH Ventures"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "set up a research and production facility in Bengaluru",
+  "headline": "Cosine Robots Raises Rs 22.36 Crore Led by Avaana Capital to Expand Robotics Manufacturing",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/cosine-robots-raises-rs-2236-crore-led-by-avaana-capital-12836867"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "22e154ab64ac",
   "date": "2026-11-23",
   "company": "Zavya",
@@ -1253,7 +1586,7 @@
   "company_brief": "It started as an online-first silver jewellery business and has since expanded into gold and lab-grown diamond jewellery.",
   "sector": "D2C & Consumer Brands",
   "sub_sector": "",
-  "round": "Undisclosed",
+  "round": "Debt",
   "amount_text": "$100 Million",
   "amount_usd_mn": 100.0,
   "amount_inr_cr": 880.0,
@@ -1278,6 +1611,14 @@
    {
     "site": "yourstory",
     "url": "https://yourstory.com/2026/11/jewellery-brand-giva-raises-100-million-from-multiples-pe"
+   },
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/giva-raises-90-crore-from-blacksoil-to-expand-retail-stores-across-india-12842869"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/11/giva-raises-rs-90-crore-from-alternative-credit-platform-blacksoil"
    }
   ],
   "extraction": "rules"
