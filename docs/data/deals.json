@@ -1,5 +1,606 @@
 [
  {
+  "id": "c714de09aa10",
+  "date": "2026-12-07",
+  "company": "Trackk",
+  "company_brief": "Around 90% of Trackk's users belong to Gen Z, with most of them between 20 and 24 years old.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$8 Million",
+  "amount_usd_mn": 8.0,
+  "amount_inr_cr": 70.4,
+  "lead_investors": [
+   "Z47"
+  ],
+  "investors": [
+   "Lightspeed"
+  ],
+  "city": "Mumbai",
+  "use_of_funds": "improve its technology, develop new products, attract more users and expand its business across India",
+  "headline": "Trackk Secures $8 Million to Expand Its Investment Platform in India",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/trackk-secures-8-million-to-expand-its-investment-platform-in-india-12872493"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/gen-z-investing-platform-trackk-raises-series-a-led-by-z47"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2430f347fc3d",
+  "date": "2026-12-07",
+  "company": "The Sweet Change",
+  "company_brief": "The Sweet Change is a Delhi-based startup that makes natural sugar alternatives. Indian cricketer Suryakumar Yadav also invested in the company.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "Delhi-based startup",
+  "round": "Pre-Series A",
+  "amount_text": "₹7.5 Crore",
+  "amount_usd_mn": 0.852,
+  "amount_inr_cr": 7.5,
+  "lead_investors": [
+   "Rebalance"
+  ],
+  "investors": [
+   "Indian Angel Network (IAN)"
+  ],
+  "city": "Delhi",
+  "use_of_funds": "launch more products, expand its online and offline sales, promote its brand and grow its team",
+  "headline": "The Sweet Change Raises ₹7.5 Crore in Pre-Series A Funding with Suryakumar Yadav",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/the-sweet-change-raises-75-crore-in-pre-series-a-funding-with-suryakumar-yadav-12873494"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "b35c00d9d505",
+  "date": "2026-12-07",
+  "company": "PathnSitu",
+  "company_brief": "PathnSitu is a cancer diagnostics startup. PathnSitu will use the money to grow its cancer testing business, improve its technology and expand into more international markets.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "cancer diagnostics startup",
+  "round": "Undisclosed",
+  "amount_text": "Rs 105 Crore",
+  "amount_usd_mn": 11.932,
+  "amount_inr_cr": 105.0,
+  "lead_investors": [
+   "HealthQuad"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "grow its cancer testing business, improve its technology and expand into more international markets",
+  "headline": "PathnSitu Raises Rs 105 Crore Funding From HealthQuad to Expand Cancer Diagnostics Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/pathnsitu-raises-rs-105-crore-funding-from-healthquad-to-expand-cancer-diagnostics-business-12872650"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "b6114587adc9",
+  "date": "2026-12-07",
+  "company": "Namma Yatri parent Moving Tech",
+  "company_brief": "It is built on open-source software and open networks such as Beckn and ONDC.",
+  "sector": "Mobility & Automotive",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 27 Cr",
+  "amount_usd_mn": 3.068,
+  "amount_inr_cr": 27.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "expand across India through partnerships with driver communities and state governments, and to strengthen its programmes aimed at improving drivers' livelihoods and well-being",
+  "headline": "Namma Yatri parent Moving Tech raises Rs 27 Cr from Michael & Susan Dell Foundation",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/namma-yatri-parent-moving-tech-rs-27-crore-michael-susan-dell-foundation"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ac70a4431164",
+  "date": "2026-12-07",
+  "company": "Algorithmic Biologics",
+  "company_brief": "It will help doctors and laboratories understand which antibiotics may or may not work against the disease.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$499K",
+  "amount_usd_mn": 0.499,
+  "amount_inr_cr": 4.39,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "develop a test that can identify resistance to 15 antibiotics through only two PCR reactions",
+  "headline": "Algorithmic Biologics Raises $499K from Gates Foundation to Develop TB Drug-Resistance Test",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/algorithmic-biologics-raises-499k-from-gates-foundation-to-develop-tb-drug-resistance-test-12873140"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "8759fd03989f",
+  "date": "2026-12-07",
+  "company": "AU Small Finance Bank",
+  "company_brief": "AU Small Finance Bank (AU SFB) has secured a $100 million financing from the Asian Infrastructure Investment Bank (AIIB) under its India Climate Mitigation On-lending Programme.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$100M",
+  "amount_usd_mn": 100.0,
+  "amount_inr_cr": 880.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "AU Small Finance Bank secures $100M financing from AIIB for climate investments",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/au-small-finance-bank-100m-financing-aiib-climate-investments"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "1f384c7dcd2a",
+  "date": "2026-12-05",
+  "company": "Shalimar Paints",
+  "company_brief": "Shalimar Paints gets BSE and NSE approval for a share swap with Infra.Market, paving the way for a proposed merger and business expansion.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "₹85",
+  "amount_usd_mn": 0.0,
+  "amount_inr_cr": 0.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Shalimar Paints gets exchange nod for Infra.Market share swap",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/startupnews/shalimar-paints-gets-exchange-nod-for-inframarket-share-swap-12867876"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "00d02f2fb74f",
+  "date": "2026-12-04",
+  "company": "Gaurav Munjal",
+  "company_brief": "Unacademy cofounder Gaurav Munjal raises $11 million for his new AI startup Magic Inc at a $55 million valuation, led by Peak XV Partners.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$11 Mn",
+  "amount_usd_mn": 11.0,
+  "amount_inr_cr": 96.8,
+  "lead_investors": [
+   "Peak XV Partners"
+  ],
+  "investors": [
+   "Blume Ventures",
+   "Activate",
+   "3one4 Capital"
+  ],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Gaurav Munjal Raises $11 Mn for New AI Startup Magic at $55 Mn Valuation",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/gaurav-munjal-raises-11-mn-for-new-ai-startup-magic-at-55-mn-valuation-12866203"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "d268dcee1ee5",
+  "date": "2026-12-03",
+  "company": "Isomorph",
+  "company_brief": "Isomorph is a San Francisco- and Bengaluru-based enterprise technology startup. Isomorph allows IT and security teams to manage access, data connections and security policies while monitoring application usage and costs.",
+  "sector": "SaaS & Enterprise Tech",
+  "sub_sector": "San Francisco- and Bengaluru-based enterprise technology sta",
+  "round": "Seed",
+  "amount_text": "$3.5 Million",
+  "amount_usd_mn": 3.5,
+  "amount_inr_cr": 30.8,
+  "lead_investors": [
+   "RTP Global"
+  ],
+  "investors": [
+   "TechU Ventures"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "expand its team, strengthen its engineering and sales functions, and support its go-to-market efforts in the US",
+  "headline": "Isomorph Raises $3.5 Million in Seed Funding Led by RTP Global",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/isomorph-raises-35-million-in-seed-funding-led-by-rtp-global-12863131"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/isomorph-raises-seed-round-led-by-rtp-global"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ccd9e31ab0ea",
+  "date": "2026-12-03",
+  "company": "FarMart",
+  "company_brief": "FarMart is an AI-powered agrifood services platform.",
+  "sector": "Agritech & Foodtech",
+  "sub_sector": "AI-powered agrifood services platform",
+  "round": "Series C",
+  "amount_text": "$35 Million",
+  "amount_usd_mn": 35.0,
+  "amount_inr_cr": 308.0,
+  "lead_investors": [
+   "Impact Fund Denmark (IFDK)",
+   "Orios Capital",
+   "Belgian Investment Company"
+  ],
+  "investors": [
+   "General Catalyst",
+   "Omidyar Network",
+   "Z47 also participated in the round"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "strengthen its AI capabilities, expand its supply network and grow its branded food business",
+  "headline": "FarMart Raises $35 Million in Series C Round To Scale AI Stack",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/farmart-raises-35-million-in-series-c-round-to-scale-ai-stack-12861482"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "26febb004957",
+  "date": "2026-12-03",
+  "company": "Anubal Fusion",
+  "company_brief": "Anubal Fusion is a deep-tech startup developing laser-driven nuclear fusion technology. The company's research focuses on using high-energy lasers for fusion.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "deep-tech startup developing laser-driven nuclear fusion tec",
+  "round": "Undisclosed",
+  "amount_text": "Rs 25 Crore",
+  "amount_usd_mn": 2.841,
+  "amount_inr_cr": 25.0,
+  "lead_investors": [
+   "Rainmatter",
+   "Speciale Invest"
+  ],
+  "investors": [
+   "BYT Capital",
+   "Manish Gandhi",
+   "Dr Ravindranath",
+   "Mukul Jain",
+   "Dr Pravin Kini"
+  ],
+  "city": "Hyderabad",
+  "use_of_funds": "advance its laser fusion research, develop indigenous manufacturing capabilities and explore commercial applications for high-energy laser technology",
+  "headline": "Anubal Fusion Raises Rs 25 Crore in Funding Led by Rainmatter and Speciale Invest",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/anubal-fusion-raises-rs-25-crore-in-funding-led-by-rainmatter-and-speciale-invest-12862103"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "63fbfcda5ffd",
+  "date": "2026-12-02",
+  "company": "Secret Alchemist",
+  "company_brief": "Secret Alchemist is an Indian clean fragrance brand. Founded by Ankita Thadani and Akash Valia, the company began as a wellness brand offering aromatherapy and essential oil products.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "Indian clean fragrance brand",
+  "round": "Undisclosed",
+  "amount_text": "$6 Million",
+  "amount_usd_mn": 6.0,
+  "amount_inr_cr": 52.8,
+  "lead_investors": [
+   "Unilever Ventures"
+  ],
+  "investors": [
+   "DSG Consumer Partners"
+  ],
+  "city": "",
+  "use_of_funds": "brand building, team expansion, research and development, and growth across online and offline sales channels",
+  "headline": "Secret Alchemist Raises $6 Million in Funding Led by Unilever Ventures",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/secret-alchemist-raises-6-million-in-funding-led-by-unilever-ventures-12859536"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/perfume-brand-secret-alchemist-raises-6-million-funding"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "3200a63e36ec",
+  "date": "2026-12-02",
+  "company": "HandyPanda",
+  "company_brief": "HandyPanda is a Gurugram-based construction materials quick commerce startup. It aims to make it easier for customers to source building supplies from multiple categories through a single platform.",
+  "sector": "Real Estate & Proptech",
+  "sub_sector": "Gurugram-based construction materials quick commerce startup",
+  "round": "Seed",
+  "amount_text": "Rs 7.5 Crore",
+  "amount_usd_mn": 0.852,
+  "amount_inr_cr": 7.5,
+  "lead_investors": [
+   "Stargazer Fund"
+  ],
+  "investors": [
+   "Sankalp Kathuria",
+   "Co-Founder",
+   "CEO of Broadway",
+   "Maitreya Wagh",
+   "Co-Founder",
+   "CEO of Bolna AI"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "expand across Delhi NCR and enter new cities",
+  "headline": "HandyPanda Raises Rs 7.5 Crore in Seed Round Led by Stargazer Fund",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/handypanda-raises-rs-75-crore-in-seed-round-led-by-stargazer-fund-12861538"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/handypanda-raises-rs-75-cr-seed-funding-led-by-stargazer-fund"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "21622229e6e4",
+  "date": "2026-12-01",
+  "company": "Who",
+  "company_brief": "Technology is increasingly embedded in the future of work, and the question of who gets to build with it is equally crucial.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Undisclosed",
+  "amount_usd_mn": null,
+  "amount_inr_cr": null,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Chennai",
+  "use_of_funds": "",
+  "headline": "Who gets to build with AI? A record-setting hackathon puts women in STEM at the center of the answer",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/herstory/2026/12/who-gets-to-build-with-ai-a-record-setting-hackathon-puts-women-in-stem-at-the-center-of-the-answer"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "c50ae1ca786a",
+  "date": "2026-12-01",
+  "company": "Soket AI",
+  "company_brief": "The company is also building an enterprise platform that uses AI agents to handle tasks across financial services, defence and cybersecurity.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$27 Mn",
+  "amount_usd_mn": 27.0,
+  "amount_inr_cr": 237.6,
+  "lead_investors": [],
+  "investors": [
+   "Finserv Intelligence through Bajaj Finance",
+   "Pennant Technologies",
+   "Finvolve"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "develop its AI foundation models, expand training datasets and hire researchers",
+  "headline": "Soket AI Closes $27 Mn in Seed Round With IndiaAI Mission Support",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/soket-ai-closes-27-mn-in-seed-round-with-indiaai-mission-support-12856355"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/soketai-raises-27-million-seed-round-govt-india-ai-mission"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "4ea86a6550f1",
+  "date": "2026-12-01",
+  "company": "QUA",
+  "company_brief": "QUA is a Mumbai-based premium women's fashion brand. It has served more than 50,000 customers and reported a repeat purchase rate of 40%.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "Mumbai-based premium women's fashion brand",
+  "round": "Seed",
+  "amount_text": "₹7 Crore",
+  "amount_usd_mn": 0.795,
+  "amount_inr_cr": 7.0,
+  "lead_investors": [
+   "Spotlight Strategic Partners"
+  ],
+  "investors": [],
+  "city": "Mumbai",
+  "use_of_funds": "expand its product range, attract more customers, strengthen its team and improve business operations",
+  "headline": "QUA Raises ₹7 Crore in Seed Round Led by Spotlight Strategic Partners",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/qua-raises-7-crore-in-seed-round-led-by-spotlight-strategic-partners-12856620"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "d4543ca1fdc2",
+  "date": "2026-12-01",
+  "company": "NeuralGarage",
+  "company_brief": "NeuralGarage is a Bengaluru-based generative AI startup. It can adjust expressions such as happiness, sadness and anger during post-production.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "Bengaluru-based generative AI startup",
+  "round": "Series A",
+  "amount_text": "$3 Mn",
+  "amount_usd_mn": 3.0,
+  "amount_inr_cr": 26.4,
+  "lead_investors": [
+   "Navam Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "strengthen its technology, expand marketing and scale its go-to-market operations",
+  "headline": "NeuralGarage Raises $3 Mn in Series A Round Led by Navam Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/neuralgarage-raises-3-mn-in-series-a-round-led-by-navam-capital-12856134"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ea2d5bd81150",
+  "date": "2026-12-01",
+  "company": "Ixana",
+  "company_brief": "The startup has developed Wi-R chips that create a private wireless network, allowing AI glasses and wearables to continuously offload computing tasks to a smartphone.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$16M",
+  "amount_usd_mn": 16.0,
+  "amount_inr_cr": 140.8,
+  "lead_investors": [
+   "10x Founders Fund"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Ixana raises $16M to power the next generation of AI wearables",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/ixana-raises-16m-to-power-the-next-generation-of-ai-wearables"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "d3447df1f902",
+  "date": "2026-12-01",
+  "company": "Freyr Energy",
+  "company_brief": "Founded in 2014, Hyderabad-based Freyr Energy has expanded access to clean electricity across India, delivering 24,000+ residential and 1,300+ commercial solar projects to date, the company said in a statement.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$10M",
+  "amount_usd_mn": 10.0,
+  "amount_inr_cr": 88.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "finance Freyr Energy’s inventory, including solar panels, inverters and other equipment required for rooftop installations",
+  "headline": "Freyr Energy secures $10M from Mirova",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "3f2db26b19cd",
+  "date": "2026-12-01",
+  "company": "Away AI",
+  "company_brief": "Away AI is an AI-powered travel booking platform. Away AI aims to bring these networks together through its AI-powered platform.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "AI-powered travel booking platform",
+  "round": "Seed",
+  "amount_text": "$1.1 Mn",
+  "amount_usd_mn": 1.1,
+  "amount_inr_cr": 9.68,
+  "lead_investors": [
+   "IndiaQuotient"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand its network of more than 500 online and offline travel partners, strengthen its AI-powered platform and invest in marketing and brand building",
+  "headline": "Away AI Raises $1.1 Mn Seed Round Led by IndiaQuotient",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855752"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "cb6606a1ae07",
+  "date": "2026-12-01",
+  "company": "Ambak",
+  "company_brief": "Ambak is a Gurugram-based home loan distribution startup. It also plans to develop affordable housing loan products with lending partners and strengthen its AI capabilities.",
+  "sector": "Fintech",
+  "sub_sector": "Gurugram-based home loan distribution startup",
+  "round": "Series A",
+  "amount_text": "$15 Mn",
+  "amount_usd_mn": 15.0,
+  "amount_inr_cr": 132.0,
+  "lead_investors": [
+   "Z47",
+   "Quona Capital"
+  ],
+  "investors": [
+   "Peak XV Partners",
+   "AdvantEdge VC",
+   "DeVC also participated in the round"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "expand into construction finance and secured business loan distribution",
+  "headline": "Ambak Raises $15 Mn in Funding Led by Z47 and Quona Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/ambak-raises-15-mn-in-funding-led-by-z47-and-quona-capital-12856242"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/ambak-raises-15-million-series-a-to-digitise-indias-home-loan-journey"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "69af361f7625",
   "date": "2026-11-30",
   "company": "Ripik.ai",

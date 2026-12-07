@@ -18,20 +18,20 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 55,
-  "total_usd_mn": 1395.05,
+  "deal_count": 58,
+  "total_usd_mn": 1418.05,
   "top_rounds": [
    [
     "Undisclosed",
-    25
+    26
+   ],
+   [
+    "Series A",
+    8
    ],
    [
     "Seed",
     7
-   ],
-   [
-    "Series A",
-    6
    ],
    [
     "Series B",
@@ -41,11 +41,15 @@
   "top_investors": [
    [
     "Z47",
-    3
+    5
    ],
    [
     "Peak XV Partners",
-    3
+    4
+   ],
+   [
+    "Lightspeed",
+    2
    ],
    [
     "FMO",
@@ -66,10 +70,6 @@
    [
     "Atrium Ventures",
     2
-   ],
-   [
-    "Vertex Ventures",
-    1
    ]
   ]
  },
@@ -92,20 +92,20 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 159,
-  "total_usd_mn": 2200.11,
+  "deal_count": 166,
+  "total_usd_mn": 2258.71,
   "top_rounds": [
    [
     "Seed",
-    39
+    41
    ],
    [
     "Series A",
-    33
+    34
    ],
    [
     "Undisclosed",
-    23
+    27
    ],
    [
     "Pre-Seed",
@@ -119,18 +119,22 @@
    ],
    [
     "Peak XV Partners",
-    6
+    7
+   ],
+   [
+    "3one4 Capital",
+    5
    ],
    [
     "Shastra VC",
     5
    ],
    [
-    "Together Fund",
+    "Blume Ventures",
     4
    ],
    [
-    "3one4 Capital",
+    "Together Fund",
     4
    ],
    [
@@ -139,10 +143,6 @@
    ],
    [
     "All In Capital",
-    3
-   ],
-   [
-    "IvyCap Ventures",
     3
    ]
   ]
@@ -166,19 +166,19 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 10,
-  "total_usd_mn": 313.52,
+  "deal_count": 11,
+  "total_usd_mn": 317.02,
   "top_rounds": [
    [
     "Undisclosed",
     4
    ],
    [
-    "Pre-Seed",
-    2
+    "Seed",
+    3
    ],
    [
-    "Seed",
+    "Pre-Seed",
     2
    ],
    [
@@ -187,6 +187,14 @@
    ]
   ],
   "top_investors": [
+   [
+    "RTP Global",
+    1
+   ],
+   [
+    "TechU Ventures",
+    1
+   ],
    [
     "India SME Investments",
     1
@@ -232,16 +240,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 95,
-  "total_usd_mn": 1442.85,
+  "deal_count": 98,
+  "total_usd_mn": 1450.5,
   "top_rounds": [
    [
     "Undisclosed",
-    21
+    22
    ],
    [
     "Seed",
-    18
+    19
    ],
    [
     "Pre-Seed",
@@ -262,6 +270,10 @@
     4
    ],
    [
+    "Rebalance",
+    3
+   ],
+   [
     "Sharrp Ventures",
     3
    ],
@@ -274,15 +286,11 @@
     3
    ],
    [
-    "RPSG Capital",
+    "Indian Angel Network (IAN)",
     2
    ],
    [
-    "AJVC",
-    2
-   ],
-   [
-    "3one4 Capital",
+    "Unilever Ventures",
     2
    ]
   ]
@@ -380,19 +388,19 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 45,
-  "total_usd_mn": 354.85,
+  "deal_count": 46,
+  "total_usd_mn": 366.78,
   "top_rounds": [
    [
     "Seed",
     11
    ],
    [
-    "Series A",
-    9
+    "Undisclosed",
+    10
    ],
    [
-    "Undisclosed",
+    "Series A",
     9
    ],
    [
@@ -528,12 +536,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 38,
-  "total_usd_mn": 5298.42,
+  "deal_count": 40,
+  "total_usd_mn": 5408.42,
   "top_rounds": [
    [
     "Undisclosed",
-    13
+    15
    ],
    [
     "Seed",
@@ -602,19 +610,19 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 12,
-  "total_usd_mn": 476.67,
+  "deal_count": 13,
+  "total_usd_mn": 479.74,
   "top_rounds": [
+   [
+    "Undisclosed",
+    3
+   ],
    [
     "Pre-Seed",
     2
    ],
    [
     "Seed",
-    2
-   ],
-   [
-    "Undisclosed",
     2
    ],
    [
@@ -750,8 +758,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 16,
-  "total_usd_mn": 153.79,
+  "deal_count": 17,
+  "total_usd_mn": 188.79,
   "top_rounds": [
    [
     "Undisclosed",
@@ -766,7 +774,7 @@
     2
    ],
    [
-    "Pre-Seed",
+    "Series C",
     1
    ]
   ],
@@ -776,31 +784,31 @@
     2
    ],
    [
+    "Impact Fund Denmark (IFDK)",
+    1
+   ],
+   [
+    "Orios Capital",
+    1
+   ],
+   [
+    "Belgian Investment Company",
+    1
+   ],
+   [
+    "General Catalyst",
+    1
+   ],
+   [
+    "Omidyar Network",
+    1
+   ],
+   [
+    "Z47 also participated in the round",
+    1
+   ],
+   [
     "DSG Consumer Partners",
-    1
-   ],
-   [
-    "First Bridge",
-    1
-   ],
-   [
-    "OTP Ventures",
-    1
-   ],
-   [
-    "Sadev Capital",
-    1
-   ],
-   [
-    "Maiuni Ventures",
-    1
-   ],
-   [
-    "Aramco Ventures",
-    1
-   ],
-   [
-    "Lightspeed India",
     1
    ]
   ]
@@ -898,12 +906,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 9,
-  "total_usd_mn": 188.84,
+  "deal_count": 10,
+  "total_usd_mn": 189.69,
   "top_rounds": [
    [
     "Undisclosed",
     4
+   ],
+   [
+    "Seed",
+    2
    ],
    [
     "Debt",
@@ -912,43 +924,39 @@
    [
     "Series A",
     1
-   ],
-   [
-    "Strategic",
-    1
    ]
   ],
   "top_investors": [
+   [
+    "Co-Founder",
+    2
+   ],
    [
     "Sparrow Capital",
     2
    ],
    [
+    "Stargazer Fund",
+    1
+   ],
+   [
+    "Sankalp Kathuria",
+    1
+   ],
+   [
+    "CEO of Broadway",
+    1
+   ],
+   [
+    "Maitreya Wagh",
+    1
+   ],
+   [
+    "CEO of Bolna AI",
+    1
+   ],
+   [
     "Accel",
-    1
-   ],
-   [
-    "Zacua Ventures",
-    1
-   ],
-   [
-    "Info Edge Ventures",
-    1
-   ],
-   [
-    "3one4 Capital",
-    1
-   ],
-   [
-    "Alteria Capital",
-    1
-   ],
-   [
-    "Genesia Ventures",
-    1
-   ],
-   [
-    "Nexus Venture Partners",
     1
    ]
   ]
@@ -972,12 +980,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 40,
-  "total_usd_mn": 575.76,
+  "deal_count": 41,
+  "total_usd_mn": 578.6,
   "top_rounds": [
    [
     "Undisclosed",
-    11
+    12
    ],
    [
     "Seed",
@@ -993,6 +1001,10 @@
    ]
   ],
   "top_investors": [
+   [
+    "Rainmatter",
+    2
+   ],
    [
     "Omnivore",
     2
@@ -1020,10 +1032,6 @@
    [
     "IvyCap Ventures",
     2
-   ],
-   [
-    "Crane Ventures",
-    1
    ]
   ]
  },
