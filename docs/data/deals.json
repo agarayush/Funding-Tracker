@@ -1,5 +1,715 @@
 [
  {
+  "id": "7d1a1a102599",
+  "date": "2026-12-14",
+  "company": "Trefoil Packaging",
+  "company_brief": "Established by Indian School of Business alumni Vishwa Savla, Jai Choudhary and Varun Jhabakh, Trefoil began full-scale commercial operations in mid-2024.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 300 Cr",
+  "amount_usd_mn": 34.091,
+  "amount_inr_cr": 300.0,
+  "lead_investors": [
+   "HealthKois Fund III"
+  ],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "the capital towards expanding its manufacturing capabilities, adopting advanced technologies, strengthening backward integration and investing in research and development",
+  "headline": "Hyderabad-based Trefoil Packaging raises Rs 300 Cr",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/hyderabad-based-trefoil-packaging-raises-rs-300-crore"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "b18120ef27fe",
+  "date": "2026-12-14",
+  "company": "Skillmatics",
+  "company_brief": "Founded in 2016 by Dhvanil Sheth and Devanshi Kejriwal, Skillmatics makes educational toys, games and activity kits for children.",
+  "sector": "Media, Gaming & Content",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 600 Crore",
+  "amount_usd_mn": 68.182,
+  "amount_inr_cr": 600.0,
+  "lead_investors": [
+   "Premji Invest"
+  ],
+  "investors": [
+   "Asiana Fund"
+  ],
+  "city": "Mumbai",
+  "use_of_funds": "launch new products and grow its business in the US, India and the UK",
+  "headline": "Skillmatics Secures Rs 600 Crore from Premji Invest, Asiana Fund and Sofina",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/skillmatics-secures-rs-600-crore-from-premji-invest-asiana-fund-and-sofina-12907499"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ada78aa43f35",
+  "date": "2026-12-14",
+  "company": "Sciverse",
+  "company_brief": "Deep-tech startup Sciverse Solutions has secured two Indian patents for inventions in autonomous microscopy and blood diagnostics.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 1.37 lakh",
+  "amount_usd_mn": 0.002,
+  "amount_inr_cr": 0.01,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Pune",
+  "use_of_funds": "",
+  "headline": "Deeptech startup Sciverse bags two patents in microscopy, blood diagnostics",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/deeptech-startup-sciverse-bags-two-patents-microscopy-blood-diagnostics"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "373ee3e19912",
+  "date": "2026-12-14",
+  "company": "Nabhdrishti Aerospace",
+  "company_brief": "Founded in 2023 by Rohit Chouhan, Arjun Srivatsa and Antanu Sadhu, Nabhdrishti Aerospace develops gas turbine engines in India.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "",
+  "round": "Pre-Series A",
+  "amount_text": "Rs 77 Crore",
+  "amount_usd_mn": 8.75,
+  "amount_inr_cr": 77.0,
+  "lead_investors": [
+   "35North Ventures"
+  ],
+  "investors": [
+   "Accel",
+   "IIMA Ventures also participated"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "build a new manufacturing and testing facility near Bengaluru airport",
+  "headline": "Nabhdrishti Aerospace Secures Rs 77 Crore from 35North, Ronnie Screwvala and Others",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/nabhdrishti-aerospace-secures-rs-77-crore-from-35north-ronnie-screwvala-and-others-12906499"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/nabhdrishti-aerospace-bags-rs-77-cr-scale-indigenous-jet-engine-manufacturing"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "3554a9de7251",
+  "date": "2026-12-14",
+  "company": "FreeFly",
+  "company_brief": "It also plans to develop new workout programmes, invest in research and development (R&D) and improve its technology.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Pre-Seed",
+  "amount_text": "$2.2 Million",
+  "amount_usd_mn": 2.2,
+  "amount_inr_cr": 19.36,
+  "lead_investors": [
+   "OTP Ventures",
+   "Centre Court Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "open 10 fitness studios across Bengaluru over the next 12–15 months",
+  "headline": "FreeFly Raises $2.2 Million in Pre-Seed Funding to Open 10 Fitness Studios in Bengaluru",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/freefly-raises-22-million-in-pre-seed-funding-to-open-10-fitness-studios-in-bengaluru-12907407"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "d295634c8f53",
+  "date": "2026-12-14",
+  "company": "Constl",
+  "company_brief": "Constl is a subsidiary of Space World Group that provides digital infrastructure solutions. Constl specialises in building advanced digital infrastructure for hyperscalers, neoscalers, telecom operators and OTT/CDN providers.",
+  "sector": "SaaS & Enterprise Tech",
+  "sub_sector": "subsidiary of Space World Group",
+  "round": "Undisclosed",
+  "amount_text": "$60M",
+  "amount_usd_mn": 60.0,
+  "amount_inr_cr": 528.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand its pan-India network infrastructure and meet the growing connectivity needs of hyperscalers, data centres and cloud platforms",
+  "headline": "Constl raises $60M in equity from 360 One Asset",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/constl-raises-60m-in-equity-from-360-one-asset"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ca2d7f656109",
+  "date": "2026-12-11",
+  "company": "‘Every time a woman",
+  "company_brief": "",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Undisclosed",
+  "amount_usd_mn": null,
+  "amount_inr_cr": null,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "‘Every time a woman gets empowered in India, the country gets empowered with her’",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/herstory/2026/12/ceeoindia-nosheen-sheikh-women-artisans-kashmir-project-hunar"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "1f17c2a55c7c",
+  "date": "2026-12-11",
+  "company": "ZFunds",
+  "company_brief": "The company has also given some of its leading wealth management partners a chance to invest and become shareholders.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "Rs 50 Crore",
+  "amount_usd_mn": 5.682,
+  "amount_inr_cr": 50.0,
+  "lead_investors": [
+   "Elevation Capital"
+  ],
+  "investors": [
+   "PB Fintech Chairman",
+   "Group CEO Yashish Dahiya"
+  ],
+  "city": "Gurugram",
+  "use_of_funds": "improve its AI platform, ZIVA, and expand its training platform, ZLearn, which helps wealth managers build their skills",
+  "headline": "ZFunds Raises Rs 50 Crore in Series A Funding Led by Elevation Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/zfunds-raises-rs-50-crore-in-series-a-funding-led-by-elevation-capital-12898177"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/zfunds-raises-rs-50-crore-led-by-elevation-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "1576312daed5",
+  "date": "2026-12-11",
+  "company": "TBX",
+  "company_brief": "TBX's platform enables businesses and financial institutions to modernise and streamline corporate banking operations.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series C",
+  "amount_text": "$30M",
+  "amount_usd_mn": 30.0,
+  "amount_inr_cr": 264.0,
+  "lead_investors": [
+   "Unbound"
+  ],
+  "investors": [
+   "Bessemer Venture Partners",
+   "Fundamentum Partnership"
+  ],
+  "city": "",
+  "use_of_funds": "scale its trade finance and commercial cards businesses and to build AI-led cash and risk intelligence for global treasurers",
+  "headline": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ccbd25c2df60",
+  "date": "2026-12-11",
+  "company": "NVIDIA chief financial officer Colette Kress",
+  "company_brief": "NVIDIA said the awards were intended to support “leadership team continuity and consistent execution of the company's strategic and operating priorities”.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$26.36 million",
+  "amount_usd_mn": 26.36,
+  "amount_inr_cr": 231.97,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "NVIDIA’s Colette Kress leads executive stock awards with $35M in target value",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/nvidia-colette-kress-leads-executive-stock-awards-with-35-million-in-target-value"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "b00f90aff251",
+  "date": "2026-12-11",
+  "company": "Frido",
+  "company_brief": "The company will use the money to launch new products, improve its research and development (R&D), expand its manufacturing and strengthen its distribution network.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 250 Crore",
+  "amount_usd_mn": 28.409,
+  "amount_inr_cr": 250.0,
+  "lead_investors": [
+   "Claypond Capital",
+   "Medical Group (MEMG)"
+  ],
+  "investors": [],
+  "city": "Pune",
+  "use_of_funds": "launch new products, improve its research and development (R&D), expand its manufacturing and strengthen its distribution network",
+  "headline": "Frido Raises Rs 250 Crore from Claypond Capital and OrbiMed",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/frido-raises-rs-250-crore-from-claypond-capital-and-orbimed-12897713"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/consumer-health-brand-frido-raises-rs-250-crore-claypond-capital-orbimed"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "f7e5b92e0775",
+  "date": "2026-12-11",
+  "company": "AgentPhone",
+  "company_brief": "It also plans to add more communication channels and improve its platform to serve more customers.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$4.5 Million",
+  "amount_usd_mn": 4.5,
+  "amount_inr_cr": 39.6,
+  "lead_investors": [],
+  "investors": [
+   "Robinhood Ventures",
+   "Swift Ventures",
+   "Y Combinator (YC)",
+   "Pioneer Fund",
+   "Rebel Fund"
+  ],
+  "city": "",
+  "use_of_funds": "grow its team, hire its first engineers and expand into new countries",
+  "headline": "AgentPhone Raises $4.5 Million in Seed Funding to Expand AI Communication Platform",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/agentphone-raises-45-million-in-seed-funding-to-expand-ai-communication-platform-12897641"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "75485689e087",
+  "date": "2026-12-10",
+  "company": "The Healthy Binge",
+  "company_brief": "Founded in 2021 by Pranav Korke and Karan Korke, The Healthy Binge makes healthy snacks using millets and other traditional grains.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "₹7.5 Crore",
+  "amount_usd_mn": 0.852,
+  "amount_inr_cr": 7.5,
+  "lead_investors": [
+   "Avacado LLC"
+  ],
+  "investors": [],
+  "city": "Pune",
+  "use_of_funds": "launch more products, build its brand and expand its distribution network across India",
+  "headline": "The Healthy Binge Raises ₹7.5 Crore in Seed Round Led by Avacado LLC to Expand Healthy Snacks Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/the-healthy-binge-raises-75-crore-in-seed-round-12882398"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "e77b8d8c406c",
+  "date": "2026-12-10",
+  "company": "Oolka",
+  "company_brief": "The company also plans to work with more banks, NBFCs and other financial institutions.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series B",
+  "amount_text": "$45 Million",
+  "amount_usd_mn": 45.0,
+  "amount_inr_cr": 396.0,
+  "lead_investors": [
+   "Bessemer Venture Partners"
+  ],
+  "investors": [
+   "Accel",
+   "Lightspeed",
+   "Z47 also took part"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its AI technology, hire more employees and expand its computing infrastructure",
+  "headline": "Oolka Secures $45 Million Series B Round to Expand AI-Based Financial Services",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/oolka-secures-45-million-series-b-funding-to-expand-ai-based-financial-services-12882533"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/oolka-raises-45-million-series-b-led-by-bessemer-venture-partners"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "40f8d6ced329",
+  "date": "2026-12-10",
+  "company": "Freshleaf Tea",
+  "company_brief": "Founded by Balkirat Singh and Muneet Arora, Freshleaf Tea is building a tea brand that combines traditional tea varieties with new flavours and ready-to-drink products.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "Undisclosed",
+  "amount_usd_mn": null,
+  "amount_inr_cr": null,
+  "lead_investors": [
+   "Growth91",
+   "Growth Sense Venture Fund"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "",
+  "headline": "Freshleaf Tea Raises Seed Funding Led by Growth91 and Growth Sense Venture Fund",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/freshleaf-tea-raises-seed-funding-led-by-growth91-and-growth-sense-venture-fund-12888635"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "cb8926b019bd",
+  "date": "2026-12-10",
+  "company": "AtomCrest",
+  "company_brief": "The startup is developing technology that helps manufacturers detect small changes in materials during production.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Pre-Seed",
+  "amount_text": "Rs 10 Crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [
+   "Speciale Invest"
+  ],
+  "investors": [
+   "Srivenkata Subramanian Narasimhan",
+   "Tanay Desai",
+   "Chaitanya Hegde",
+   "Parth Mehta"
+  ],
+  "city": "",
+  "use_of_funds": "improve its technology, strengthen its sensing and AI capabilities and grow its engineering team",
+  "headline": "AtomCrest Secures Rs 10 Crore to Develop AI-Powered Material Testing Technology",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/atomcrest-secures-rs-10-crore-to-develop-ai-powered-material-testing-technology-12892869"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "d663d5291e29",
+  "date": "2026-12-09",
+  "company": "EarthEn Energy",
+  "company_brief": "EarthEn Energy is a startup working on thermal energy storage. Founded in 2021 by Manas Pathak and Palash Panja, EarthEn Energy develops energy storage systems that help industries store heat and reuse it when needed.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "startup working on thermal energy storage",
+  "round": "Seed",
+  "amount_text": "$4.2 Million",
+  "amount_usd_mn": 4.2,
+  "amount_inr_cr": 36.96,
+  "lead_investors": [
+   "Transition VC"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "expand its business, bring its technology to more customers, improve its products and increase its manufacturing capacity in India and overseas markets",
+  "headline": "EarthEn Energy Secures $4.2 Million Seed Round to Expand Thermal Energy Storage Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/earthen-energy-secures-42-million-seed-round-12879048"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "a12259a2417e",
+  "date": "2026-12-09",
+  "company": "Curium",
+  "company_brief": "Curium is an AI startup that helps brands appear in AI search results. It also plans to increase its enterprise customer base from more than 20 to over 100.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "AI startup",
+  "round": "Seed",
+  "amount_text": "$9 Million",
+  "amount_usd_mn": 9.0,
+  "amount_inr_cr": 79.2,
+  "lead_investors": [
+   "General Catalyst",
+   "Nexus Venture Partners"
+  ],
+  "investors": [
+   "Vicus Ventures"
+  ],
+  "city": "",
+  "use_of_funds": "improve its technology and grow its team",
+  "headline": "Curium Raises $9 Million in Seed Funding Led by General Catalyst and Nexus Venture Partners",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/curium-raises-9-million-in-seed-funding-led-by-general-catalyst-and-nexus-venture-partners-12884052"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/geo-ai-startup-curium-funding-general-catalyst-nexus-venture-partners"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "be6e3a0bfe88",
+  "date": "2026-12-09",
+  "company": "Basil",
+  "company_brief": "It also plans to strengthen its supply chain and expand its online and offline presence across India.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "₹60 Cr",
+  "amount_usd_mn": 6.818,
+  "amount_inr_cr": 60.0,
+  "lead_investors": [
+   "Vertex Ventures"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "launch more products and improve its design and product development",
+  "headline": "Basil Raises ₹60 Cr in Series A Round Led by Vertex Ventures to Expand Kids&#x27; Lifestyle Brand",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/basil-raises-60-cr-in-series-a-round-12879316"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "46ee5ee34e3d",
+  "date": "2026-12-08",
+  "company": "Slice",
+  "company_brief": "Slice is an Indian digital banking startup. Founded by Rajan Bajaj, Slice is a digital bank that offers several financial services through one platform.",
+  "sector": "Fintech",
+  "sub_sector": "Indian digital banking startup",
+  "round": "Strategic",
+  "amount_text": "$100 Million",
+  "amount_usd_mn": 100.0,
+  "amount_inr_cr": 880.0,
+  "lead_investors": [
+   "Goodwater Capital",
+   "Neo Group Private Equity Fund"
+  ],
+  "investors": [
+   "Blume Ventures",
+   "Moore Strategic Ventures also took part"
+  ],
+  "city": "",
+  "use_of_funds": "develop an AI-powered banking platform and improve its cybersecurity systems",
+  "headline": "Slice Raises $100 Million at $570 Million Valuation to Build AI-Powered Banking Platform",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/slice-raises-100-million-at-570-million-valuation-to-build-ai-powered-banking-platform-12877388"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/slice-raises-100-million-led-by-goodwater-capital-and-neo-group"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "1d38bb203d55",
+  "date": "2026-12-08",
+  "company": "Sachin Bansal-backed Navi",
+  "company_brief": "Founded in 2018 by Sachin Bansal and Ankit Agarwal, Navi offers loans, insurance, mutual fund investments, and UPI payments, directly and through partners.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Series B",
+  "amount_text": "$100M",
+  "amount_usd_mn": 100.0,
+  "amount_inr_cr": 880.0,
+  "lead_investors": [
+   "Elevation Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "",
+  "headline": "Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "a852d536fe1e",
+  "date": "2026-12-08",
+  "company": "Navi",
+  "company_brief": "Navi is a Bengaluru-based fintech company founded by Flipkart co-founder Sachin Bansal. Founded by Sachin Bansal, Navi is a Bengaluru-based fintech company that provides digital financial services.",
+  "sector": "Fintech",
+  "sub_sector": "Bengaluru-based fintech company",
+  "round": "Series B",
+  "amount_text": "$100 Million",
+  "amount_usd_mn": 100.0,
+  "amount_inr_cr": 880.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "grow its financial services business, including loans, insurance, mutual funds and UPI payments",
+  "headline": "Navi Raises Additional $100 Million from Elevation Capital and Prosus to Expand Fintech Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/navi-raises-additional-100-million-from-elevation-capital-and-prosus-to-expand-fintech-business-12876189"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "cfabfca90e21",
+  "date": "2026-12-08",
+  "company": "Curefoods",
+  "company_brief": "Curefoods is a Bengaluru-based cloud kitchen and food services company. Curefoods plans to open more Krispy Kreme stores at airports, multiplexes and theatres.",
+  "sector": "SaaS & Enterprise Tech",
+  "sub_sector": "Bengaluru-based cloud kitchen and food services company",
+  "round": "Debt",
+  "amount_text": "₹125 Crore",
+  "amount_usd_mn": 14.205,
+  "amount_inr_cr": 125.0,
+  "lead_investors": [
+   "BlackSoil Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "support its working capital needs and expand its Krispy Kreme outlets across India",
+  "headline": "Curefoods Raises ₹125 Crore from BlackSoil to Expand Krispy Kreme Outlets",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/curefoods-raises-125-crore-from-blacksoil-to-expand-krispy-kreme-outlets-12876804"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/curefoods-raises-rs-125-crore-in-debt-from-blacksoil-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "f69c730d8465",
+  "date": "2026-12-08",
+  "company": "Craev Foods",
+  "company_brief": "Craev Foods is a Bengaluru-based bakery manufacturing startup. Founded in 2025 by Rakesh Chandrashekar, Chinmaya Muralidhar and Nivedan K N, Craev Foods makes bakery products for other businesses.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "Bengaluru-based bakery manufacturing startup",
+  "round": "Seed",
+  "amount_text": "₹10 Crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [
+   "OG Capital"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "increase its production capacity, develop new products, expand its sales team and bring more automation into its manufacturing process",
+  "headline": "Craev Foods Raises ₹10 Crore in Seed Funding Led by OG Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/craev-foods-raises-10-crore-in-seed-funding-led-by-og-capital-12876054"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "a68b17bd51a6",
+  "date": "2026-12-08",
+  "company": "ARKLE Energy",
+  "company_brief": "ARKLE Energy is a Hyderabad-based deeptech startup working on long-duration energy storage solutions. Founded in 2023 by Jeevith Reddy and Varad Latkar, ARKLE Energy develops battery systems that can store electricity for longer periods.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "Hyderabad-based deeptech startup working on long-duration en",
+  "round": "Seed",
+  "amount_text": "₹20 Crore",
+  "amount_usd_mn": 2.273,
+  "amount_inr_cr": 20.0,
+  "lead_investors": [
+   "Gruhas"
+  ],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "install its vanadium redox flow battery (VRFB) system at the Defence Research and Development Organisation (DRDO) and expand its manufacturing operations",
+  "headline": "ARKLE Energy Raises ₹20 Crore Seed Funding Led by Gruhas to Expand Long-Duration Battery Storage",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/arkle-energy-raises-20-crore-seed-funding-led-by-gruhas-to-expand-long-duration-battery-storage-12875732"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "c714de09aa10",
   "date": "2026-12-07",
   "company": "Trackk",

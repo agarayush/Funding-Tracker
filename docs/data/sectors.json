@@ -18,24 +18,24 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 58,
-  "total_usd_mn": 1418.05,
+  "deal_count": 66,
+  "total_usd_mn": 1825.1,
   "top_rounds": [
    [
     "Undisclosed",
-    26
+    28
    ],
    [
     "Series A",
+    9
+   ],
+   [
+    "Series B",
     8
    ],
    [
     "Seed",
     7
-   ],
-   [
-    "Series B",
-    5
    ]
   ],
   "top_investors": [
@@ -49,26 +49,26 @@
    ],
    [
     "Lightspeed",
+    3
+   ],
+   [
+    "Elevation Capital",
+    2
+   ],
+   [
+    "Bessemer Venture Partners",
+    2
+   ],
+   [
+    "Accel",
+    2
+   ],
+   [
+    "Blume Ventures",
     2
    ],
    [
     "FMO",
-    2
-   ],
-   [
-    "SMBC Asia Rising Fund",
-    2
-   ],
-   [
-    "Elev8 Venture Partners",
-    2
-   ],
-   [
-    "India",
-    2
-   ],
-   [
-    "Atrium Ventures",
     2
    ]
   ]
@@ -92,12 +92,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 166,
-  "total_usd_mn": 2258.71,
+  "deal_count": 169,
+  "total_usd_mn": 2273.35,
   "top_rounds": [
    [
     "Seed",
-    41
+    43
    ],
    [
     "Series A",
@@ -109,7 +109,7 @@
    ],
    [
     "Pre-Seed",
-    21
+    22
    ]
   ],
   "top_investors": [
@@ -130,20 +130,20 @@
     5
    ],
    [
+    "Speciale Invest",
+    4
+   ],
+   [
+    "Nexus Venture Partners",
+    4
+   ],
+   [
     "Blume Ventures",
     4
    ],
    [
     "Together Fund",
     4
-   ],
-   [
-    "Arkam Ventures",
-    4
-   ],
-   [
-    "All In Capital",
-    3
    ]
   ]
  },
@@ -166,12 +166,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 11,
-  "total_usd_mn": 317.02,
+  "deal_count": 13,
+  "total_usd_mn": 391.22,
   "top_rounds": [
    [
     "Undisclosed",
-    4
+    5
    ],
    [
     "Seed",
@@ -182,11 +182,15 @@
     2
    ],
    [
-    "Series A",
+    "Debt",
     1
    ]
   ],
   "top_investors": [
+   [
+    "BlackSoil Capital",
+    1
+   ],
    [
     "RTP Global",
     1
@@ -214,10 +218,6 @@
    [
     "Inflection Point Ventures",
     1
-   ],
-   [
-    "Piper Serica",
-    1
    ]
   ]
  },
@@ -240,8 +240,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 98,
-  "total_usd_mn": 1450.5,
+  "deal_count": 100,
+  "total_usd_mn": 1457.32,
   "top_rounds": [
    [
     "Undisclosed",
@@ -249,7 +249,7 @@
    ],
    [
     "Seed",
-    19
+    20
    ],
    [
     "Pre-Seed",
@@ -257,7 +257,7 @@
    ],
    [
     "Series A",
-    11
+    12
    ]
   ],
   "top_investors": [
@@ -388,16 +388,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 46,
-  "total_usd_mn": 366.78,
+  "deal_count": 50,
+  "total_usd_mn": 398.25,
   "top_rounds": [
    [
-    "Seed",
-    11
+    "Undisclosed",
+    12
    ],
    [
-    "Undisclosed",
-    10
+    "Seed",
+    12
    ],
    [
     "Series A",
@@ -422,6 +422,10 @@
     3
    ],
    [
+    "OTP Ventures",
+    2
+   ],
+   [
     "Blume Ventures",
     2
    ],
@@ -435,10 +439,6 @@
    ],
    [
     "Prime Venture Partners",
-    2
-   ],
-   [
-    "Leo Capital",
     2
    ]
   ]
@@ -536,8 +536,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 40,
-  "total_usd_mn": 5408.42,
+  "deal_count": 42,
+  "total_usd_mn": 5414.89,
   "top_rounds": [
    [
     "Undisclosed",
@@ -545,7 +545,7 @@
    ],
    [
     "Seed",
-    5
+    7
    ],
    [
     "Pre-Series A",
@@ -557,6 +557,10 @@
    ]
   ],
   "top_investors": [
+   [
+    "Transition VC",
+    2
+   ],
    [
     "Transition Venture Capital",
     2
@@ -584,10 +588,6 @@
    [
     "Lightspeed",
     2
-   ],
-   [
-    "Ganesh Natarajan",
-    1
    ]
   ]
  },
@@ -832,20 +832,20 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 14,
-  "total_usd_mn": 155.27,
+  "deal_count": 15,
+  "total_usd_mn": 223.45,
   "top_rounds": [
    [
     "Seed",
     5
    ],
    [
-    "Pre-Seed",
+    "Undisclosed",
     3
    ],
    [
-    "Undisclosed",
-    2
+    "Pre-Seed",
+    3
    ],
    [
     "Pre-Series A",
@@ -853,6 +853,14 @@
    ]
   ],
   "top_investors": [
+   [
+    "Premji Invest",
+    1
+   ],
+   [
+    "Asiana Fund",
+    1
+   ],
    [
     "Anand Mahindra",
     1
@@ -875,14 +883,6 @@
    ],
    [
     "General Catalyst",
-    1
-   ],
-   [
-    "Ronnie Screwvala",
-    1
-   ],
-   [
-    "Tanglin Venture Partners",
     1
    ]
   ]
@@ -980,16 +980,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 41,
-  "total_usd_mn": 578.6,
+  "deal_count": 44,
+  "total_usd_mn": 622.58,
   "top_rounds": [
    [
     "Undisclosed",
-    12
+    13
    ],
    [
     "Seed",
-    9
+    10
    ],
    [
     "Series A",
