@@ -1,15 +1,27 @@
 {
  "weeks": {
-  "2026-W51": {
+  "2026-W52": {
    "viestories": {
     "articles": 3,
-    "deals": 3,
-    "rejected": 0
+    "deals": 2,
+    "rejected": 1
    },
    "yourstory": {
-    "articles": 7,
-    "deals": 5,
+    "articles": 2,
+    "deals": 0,
     "rejected": 2
+   }
+  },
+  "2026-W51": {
+   "viestories": {
+    "articles": 22,
+    "deals": 15,
+    "rejected": 7
+   },
+   "yourstory": {
+    "articles": 44,
+    "deals": 18,
+    "rejected": 26
    }
   },
   "2026-W50": {
@@ -1152,6 +1164,64 @@
    },
    "new_deals": 25,
    "total_deals": 588
+  },
+  {
+   "started": "2026-12-21T11:01:49.863705+00:00",
+   "window": [
+    "2026-12-07",
+    "2026-12-21"
+   ],
+   "extraction": "rules",
+   "sources": {
+    "viestories": {
+     "candidates": 54,
+     "new_urls": 22,
+     "channels": {
+      "daily_sitemap": 51,
+      "news_sitemap": 3,
+      "rss": 8,
+      "listing": 45
+     },
+     "deals": 14,
+     "unparsed": 7,
+     "not_indian": 1,
+     "http": {
+      "requests": 43,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    },
+    "yourstory": {
+     "candidates": 88,
+     "new_urls": 39,
+     "channels": {
+      "sitemap": 87,
+      "news_sitemap": 7,
+      "rss": 4,
+      "funding_listing": 11
+     },
+     "deals": 13,
+     "unparsed": 26,
+     "http": {
+      "requests": 217,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    }
+   },
+   "fill_rates": {
+    "company_brief": 0.979,
+    "sub_sector": 0.25,
+    "amount_usd_mn": 0.958,
+    "lead_investors": 0.771,
+    "investors": 0.354,
+    "city": 0.646,
+    "use_of_funds": 0.875,
+    "round_known": 0.625,
+    "sector_known": 1.0
+   },
+   "new_deals": 23,
+   "total_deals": 611
   }
  ]
 }

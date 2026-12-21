@@ -1,5 +1,632 @@
 [
  {
+  "id": "3d7686bd17df",
+  "date": "2026-12-21",
+  "company": "Nootie",
+  "company_brief": "It also plans to open more retail stores and build its leadership team.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 11.3 Crore",
+  "amount_usd_mn": 1.284,
+  "amount_inr_cr": 11.3,
+  "lead_investors": [
+   "Kairon Capital"
+  ],
+  "investors": [
+   "Divisa Family Office",
+   "Innovist co-founders Rohit Chawla",
+   "Sifat Khurana"
+  ],
+  "city": "Delhi",
+  "use_of_funds": "launch new products, expand its distribution network and strengthen its presence across India",
+  "headline": "Nootie Secures Rs 11.3 Crore to Expand India&#x27;s Pet Care Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/nootie-secures-rs-113-crore-12932099"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "cc51d8f5f8d9",
+  "date": "2026-12-21",
+  "company": "Kharesiya Brands",
+  "company_brief": "The company will use the money to grow its business and expand its range of consumer brands.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 20 Crore",
+  "amount_usd_mn": 2.273,
+  "amount_inr_cr": 20.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "grow its business and expand its range of consumer brands",
+  "headline": "Kharesiya Brands Secures Rs 20 Crore in First Funding Round",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kharesiya-brands-secures-rs-20-crore-12932731"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "aac59d8d307a",
+  "date": "2026-12-19",
+  "company": "Savitar",
+  "company_brief": "Founded by Ashish Kataria, Savitar brings together three businesses.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$45M",
+  "amount_usd_mn": 45.0,
+  "amount_inr_cr": 396.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Mumbai",
+  "use_of_funds": "",
+  "headline": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "bac0bf938fb9",
+  "date": "2026-12-18",
+  "company": "Sugar.fit",
+  "company_brief": "Sugar.fit is a metabolic healthcare platform. Founded in 2021, Sugar.fit focuses on diabetes and obesity management.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "metabolic healthcare platform",
+  "round": "Series B",
+  "amount_text": "$17M",
+  "amount_usd_mn": 17.0,
+  "amount_inr_cr": 149.6,
+  "lead_investors": [
+   "Bertelsmann India Investments"
+  ],
+  "investors": [
+   "B Capital"
+  ],
+  "city": "",
+  "use_of_funds": "deployed towards strengthening the company's technology and AI capabilities, expanding its clinical network and physical healthcare infrastructure, broadening its integrated care offerings and acceler",
+  "headline": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "55e1f5e5a37b",
+  "date": "2026-12-18",
+  "company": "Prozo",
+  "company_brief": "Founded by Dr Ashvini Jakhar, Prozo is a technology-led supply chain and logistics company that helps brands manage their storage, transportation and order fulfilment operations.",
+  "sector": "Logistics & Supply Chain",
+  "sub_sector": "",
+  "round": "Series C",
+  "amount_text": "Rs 330 Crore",
+  "amount_usd_mn": 37.5,
+  "amount_inr_cr": 330.0,
+  "lead_investors": [
+   "L Catterton"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "organised retail and logistics solutions continues to grow in India",
+  "headline": "Prozo Raises Rs 330 Crore in Series C Funding Led by L Catterton to Expand Logistics Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/prozo-raises-rs-330-crore-in-series-c-funding-led-by-l-catterton-to-expand-logistics-business-12920607"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "64d526499468",
+  "date": "2026-12-17",
+  "company": "Plutas.ai",
+  "company_brief": "Founded in 2024, Plutas.ai is developing insurance solutions to help people and businesses protect themselves from financial losses caused by extreme weather conditions.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "Rs 12.5 Crore",
+  "amount_usd_mn": 1.42,
+  "amount_inr_cr": 12.5,
+  "lead_investors": [
+   "Next Bharat Ventures (NBV)"
+  ],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "develop new insurance products, improve its climate-risk technology and build partnerships with insurance companies, lenders, state governments and other organisations",
+  "headline": "Plutas.ai Secures Rs 12.5 Crore Seed Funding to Expand Climate Insurance Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/plutasai-secures-rs-125-crore-seed-funding-to-expand-climate-insurance-business-12918793"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ac66ed0f0ed9",
+  "date": "2026-12-17",
+  "company": "Jewelbox",
+  "company_brief": "Founded in May 2022 by Vidita Kochar Jain and Nipun Kochar, Jewelbox sells jewellery made with lab-grown diamonds.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$3.9 Million",
+  "amount_usd_mn": 3.9,
+  "amount_inr_cr": 34.32,
+  "lead_investors": [
+   "Physis Capital"
+  ],
+  "investors": [
+   "Dexter Ventures"
+  ],
+  "city": "Kolkata",
+  "use_of_funds": "open more stores across India, build its brand and expand its team",
+  "headline": "Jewelbox Raises $3.9 Million Series A Funding Led by Physis Capital to Expand Retail Network in India",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/jewelbox-raises-39-million-series-a-funding-led-by-physis-capital-to-expand-retail-network-in-india-12917047"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "f90232a3ed2d",
+  "date": "2026-12-17",
+  "company": "Hylan Power One",
+  "company_brief": "Hylan Power One is a deeptech startup working on energy technology. It is focused on building homegrown solutions for energy storage and helping industries reduce their carbon emissions.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "deeptech startup working on energy technology",
+  "round": "Undisclosed",
+  "amount_text": "Rs 10 Crore",
+  "amount_usd_mn": 1.136,
+  "amount_inr_cr": 10.0,
+  "lead_investors": [
+   "YourNest Venture Capital",
+   "Theia Ventures"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "develop its energy technology in India",
+  "headline": "Hylan Power One Raises Rs 10 Crore Funding from YourNest and Theia Ventures",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/hylan-power-one-raises-rs-10-crore-funding-from-yournest-and-theia-ventures-12918180"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2e87b35e7ffd",
+  "date": "2026-12-17",
+  "company": "FincFriends",
+  "company_brief": "Founded in 2017, FincFriends operates as a non-deposit-taking NBFC and offers consumer loans through its RupeeRedee app.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Debt",
+  "amount_text": "Rs 393 Cr",
+  "amount_usd_mn": 44.659,
+  "amount_inr_cr": 393.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Gurugram",
+  "use_of_funds": "grow its loan portfolio, expand credit access for RupeeRedee borrowers, strengthen operations, and meet working capital requirements",
+  "headline": "FincFriends raises Rs 393 Cr in debt",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/fincfriends-raises-rs-393-cr-in-debt"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "e1d6efd50adf",
+  "date": "2026-12-16",
+  "company": "VyomIC",
+  "company_brief": "The startup plans to launch its first satellite in 2027 for an in-orbit demonstration,, while a global constellation of 250 satellites is targeted by 2033.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$11.5M",
+  "amount_usd_mn": 11.5,
+  "amount_inr_cr": 101.2,
+  "lead_investors": [
+   "Rainmatter"
+  ],
+  "investors": [
+   "Speciale Invest"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "accelerate research and development, advance satellite construction, strengthen engineering capabilities, and integrate and validate its proprietary technology",
+  "headline": "Satellite navigation startup VyomIC bags $11.5M in funding round led by Rainmatter",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/vyomic-bags-115m-to-develop-independent-satellite-navigation-network"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "12a5adaf533d",
+  "date": "2026-12-16",
+  "company": "SpaceRelays",
+  "company_brief": "Founded in January 2025 by Manasvi Bhatt and Soumya Pratap Tripathy, SpaceRelays is building communication technology for satellites.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Pre-Seed",
+  "amount_text": "Rs 8.58 Crore",
+  "amount_usd_mn": 0.975,
+  "amount_inr_cr": 8.58,
+  "lead_investors": [
+   "Campus Fund"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "build and test its hardware, improve its technology, hire more people and develop an optical communication terminal for satellites",
+  "headline": "SpaceRelays Secures Rs 8.58 Crore to Build Satellite Communication Technology",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/spacerelays-secures-rs-858-crore-to-build-satellite-communication-technology-12914726"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ea8a5b298946",
+  "date": "2026-12-16",
+  "company": "Kello",
+  "company_brief": "Founded in 2025 by Mona Gandhi and Subramanya Jingade, Kello is an AI-powered platform that helps companies find the right people for their job openings.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$3.7 Million",
+  "amount_usd_mn": 3.7,
+  "amount_inr_cr": 32.56,
+  "lead_investors": [
+   "Peak XV Partners"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "enter more markets, grow its team and improve its AI-based technology for finding candidates",
+  "headline": "Kello Secures $3.7 Million to Expand Its AI-Powered Recruitment Platform",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kello-secures-37-million-to-expand-its-ai-powered-recruitment-platform-12913605"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2fc0d0218fc1",
+  "date": "2026-12-16",
+  "company": "GenWorks Health",
+  "company_brief": "It also plans to expand its business across hospitals, diagnostic centres and primary healthcare providers in India.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 65 Crore",
+  "amount_usd_mn": 7.386,
+  "amount_inr_cr": 65.0,
+  "lead_investors": [
+   "Somerset Indus Capital Partners",
+   "Evolvence Equity Partners"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its financial position, ensure better product availability and improve customer service",
+  "headline": "GenWorks Health Raises Rs 65 Crore from Existing Investors to Expand Healthcare Technology Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/genworks-health-raises-rs-65-crore-from-existing-investors-to-expand-healthcare-technology-business-12915053"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "313b0b7846c6",
+  "date": "2026-12-16",
+  "company": "Dynolt",
+  "company_brief": "The company also plans to expand its existing R&D centre and set up another manufacturing unit in Bengaluru.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "Bengaluru-based power electronics design and manufacturing c",
+  "round": "Pre-Series A",
+  "amount_text": "$5 Million",
+  "amount_usd_mn": 5.0,
+  "amount_inr_cr": 44.0,
+  "lead_investors": [
+   "Transition VC"
+  ],
+  "investors": [],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its technology, strengthen its research and development (R&D) team and expand its manufacturing operations",
+  "headline": "Dynolt Raises $5 Million Pre-Series A Funding Led by Transition VC to Expand Manufacturing",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/dynolt-raises-5-million-pre-series-a-funding-led-by-transition-vc-to-expand-manufacturing-12914612"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/dynolt-raises-5-million-in-pre-series-a-led-by-transition-vc"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "7efa9beaf98b",
+  "date": "2026-12-16",
+  "company": "Bengaluru-headquartered GenWorks Health",
+  "company_brief": "Bengaluru-headquartered GenWorks Health has raised Rs 65 crore in a fresh equity investment round led by existing institutional investors Somerset Indus Capital Partners and Evolvence Equity Partners.",
+  "sector": "Healthtech & Biotech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 65 crore",
+  "amount_usd_mn": 7.386,
+  "amount_inr_cr": 65.0,
+  "lead_investors": [
+   "Evolvence Equity Partners"
+  ],
+  "investors": [
+   "Wipro GE Healthcare"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "strengthen the company's capital base and working capital position, enhance product availability and customer experience, and provide the financial foundation for sustainable and profitable growth acr",
+  "headline": "GenWorks Health raises Rs 65 Cr in funding round led by Somerset Indus Capital Partners, Evolvence Equity\r\nPartners",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/genworks-health-raises-rs-65-cr-somerset-indus-capital-partners-evolvence-equity"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "6a3558422985",
+  "date": "2026-12-16",
+  "company": "Aktoria Robotics",
+  "company_brief": "It also plans to hire more people and expand its data collection work in global markets.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$6 Million",
+  "amount_usd_mn": 6.0,
+  "amount_inr_cr": 52.8,
+  "lead_investors": [
+   "Accel"
+  ],
+  "investors": [
+   "Y Combinator",
+   "Pioneer Fund",
+   "Duke Capital Partners"
+  ],
+  "city": "Noida",
+  "use_of_funds": "expand its Noida facility, bring in more robots and set up operator stations that can work 24 hours a day",
+  "headline": "Aktoria Robotics Raises $6 Million Seed Funding Led by Accel",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/aktoria-robotics-raises-6-million-seed-funding-led-by-accel-12914164"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/aktoria-robotics-raises-6-million-in-seed-led-by-accel"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "1ff9e9a99790",
+  "date": "2026-12-15",
+  "company": "Y Combinator backed Kara",
+  "company_brief": "The startup develops diamond materials and semiconductor integration technologies, with the long-term aim of building computer chips out of diamond.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$8.2M",
+  "amount_usd_mn": 8.2,
+  "amount_inr_cr": 72.16,
+  "lead_investors": [
+   "Initialized Capital"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "diamonds because of what they can do,\" said Aarin Jhaveri, Co-founder and CEO of Kara",
+  "headline": "Y Combinator backed Kara raises $8.2M in seed funding",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "2c17b56df61c",
+  "date": "2026-12-15",
+  "company": "SOLARA",
+  "company_brief": "Founded in 2022 by Gopal Kolli and Swetha Parvathaneni, SOLARA is a home and kitchen appliances brand that focuses on products for healthier cooking and everyday use.",
+  "sector": "Climate & Cleantech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 250 Crore",
+  "amount_usd_mn": 28.409,
+  "amount_inr_cr": 250.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "Hyderabad",
+  "use_of_funds": "launch new products, expand its manufacturing operations and grow its retail presence across India",
+  "headline": "SOLARA Raises Rs 250 Crore from Faering Capital to Expand Its Home Appliances Business",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/solara-raises-rs-250-crore-from-faering-capital-to-expand-its-home-appliances-business-12911530"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/kitchen-appliances-brand-solara-raises-rs-250-cr-growth-equity-faering-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "6f5c9202399e",
+  "date": "2026-12-15",
+  "company": "Probus",
+  "company_brief": "The company will also explore expansion into select non-insurance products and services.",
+  "sector": "Fintech",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "Rs 65 Cr",
+  "amount_usd_mn": 7.386,
+  "amount_inr_cr": 65.0,
+  "lead_investors": [
+   "Pentara Capital"
+  ],
+  "investors": [],
+  "city": "New Delhi",
+  "use_of_funds": "the fresh capital towards strengthening its artificial intelligence (AI), automation and digital capabilities",
+  "headline": "InsurTech platform Probus raises Rs 65 Cr from Pentara Capital",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/insurtech-platform-probus-raises-rs-65-cr-from-pentara-capital"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "789dc48ce5d8",
+  "date": "2026-12-15",
+  "company": "Kara",
+  "company_brief": "The company is building diamond-based technology that could make future computer chips faster and more efficient.",
+  "sector": "AI & Deeptech",
+  "sub_sector": "",
+  "round": "Seed",
+  "amount_text": "$8.2 Million",
+  "amount_usd_mn": 8.2,
+  "amount_inr_cr": 72.16,
+  "lead_investors": [
+   "Initialized Capital"
+  ],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "improve its diamond production, chip integration and research work",
+  "headline": "Kara Secures $8.2 Million Seed Round to Build Diamond Semiconductor Technology",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/kara-secures-82-million-seed-round-to-build-diamond-semiconductor-technology-12911466"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "11ecbbdfe78f",
+  "date": "2026-12-15",
+  "company": "Creme Castle",
+  "company_brief": "The company also plans to open its first offline stores in Delhi-NCR.",
+  "sector": "D2C & Consumer Brands",
+  "sub_sector": "",
+  "round": "Series A",
+  "amount_text": "$5M",
+  "amount_usd_mn": 5.0,
+  "amount_inr_cr": 44.0,
+  "lead_investors": [
+   "Sharrp Ventures"
+  ],
+  "investors": [
+   "AYRA Ventures",
+   "Daksham Growth Ventures"
+  ],
+  "city": "Noida",
+  "use_of_funds": "expansion into Southern market, opening of offline stores in Delhi-NCR and hiring\r\n\r\n Creme Castle, the Noida based dessert brand, has raised $5 million in a Series A funding round led by Sharrp Ventu",
+  "headline": "Dessert brand Creme Castle raises $5M in Series A led by Sharrp Ventures",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "680dc49be752",
+  "date": "2026-12-15",
+  "company": "Country Delight",
+  "company_brief": "It also plans to expand its reach and invest in brand-building activities.",
+  "sector": "Logistics & Supply Chain",
+  "sub_sector": "",
+  "round": "Undisclosed",
+  "amount_text": "$25M",
+  "amount_usd_mn": 25.0,
+  "amount_inr_cr": 220.0,
+  "lead_investors": [],
+  "investors": [],
+  "city": "",
+  "use_of_funds": "expand capacity, strengthen its supply chain and grow its protein-rich dairy portfolio",
+  "headline": "Country Delight raises $25M from existing investor Temasek",
+  "sources": [
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/funding-country-delight-25million-from-existing-investor-temasek"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
+  "id": "ba78c3d5950f",
+  "date": "2026-12-15",
+  "company": "ASTRM Intelligence Labs",
+  "company_brief": "Founded in 2025 by Uddeshya Upadhyay and Shivam Nitin Kajale, ASTRM Intelligence Labs is building an AI-powered platform for the Indian armed forces.",
+  "sector": "Manufacturing & Industrial",
+  "sub_sector": "Bengaluru-based defence technology startup",
+  "round": "Undisclosed",
+  "amount_text": "$8.3 Million",
+  "amount_usd_mn": 8.3,
+  "amount_inr_cr": 73.04,
+  "lead_investors": [
+   "Elevation Capital"
+  ],
+  "investors": [
+   "Meraki Labs"
+  ],
+  "city": "Bengaluru",
+  "use_of_funds": "improve its technology, strengthen its research work and expand its research and engineering teams",
+  "headline": "ASTRM Intelligence Labs Secures $8.3 Million Funding Led by Elevation Capital",
+  "sources": [
+   {
+    "site": "viestories",
+    "url": "https://viestories.com/funding-alert/astrm-intelligence-labs-secures-83-million-funding-led-by-elevation-capital-12910995"
+   },
+   {
+    "site": "yourstory",
+    "url": "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
+   }
+  ],
+  "extraction": "rules"
+ },
+ {
   "id": "7d1a1a102599",
   "date": "2026-12-14",
   "company": "Trefoil Packaging",

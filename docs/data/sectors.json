@@ -18,24 +18,24 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 66,
-  "total_usd_mn": 1825.1,
+  "deal_count": 69,
+  "total_usd_mn": 1878.56,
   "top_rounds": [
    [
     "Undisclosed",
-    28
+    29
    ],
    [
     "Series A",
     9
    ],
    [
-    "Series B",
+    "Seed",
     8
    ],
    [
-    "Seed",
-    7
+    "Series B",
+    8
    ]
   ],
   "top_investors": [
@@ -92,12 +92,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 169,
-  "total_usd_mn": 2273.35,
+  "deal_count": 176,
+  "total_usd_mn": 2356.92,
   "top_rounds": [
    [
     "Seed",
-    43
+    47
    ],
    [
     "Series A",
@@ -105,21 +105,25 @@
    ],
    [
     "Undisclosed",
-    27
+    29
    ],
    [
     "Pre-Seed",
-    22
+    23
    ]
   ],
   "top_investors": [
    [
     "Accel",
-    12
+    13
    ],
    [
     "Peak XV Partners",
-    7
+    8
+   ],
+   [
+    "Speciale Invest",
+    5
    ],
    [
     "3one4 Capital",
@@ -130,7 +134,7 @@
     5
    ],
    [
-    "Speciale Invest",
+    "Y Combinator",
     4
    ],
    [
@@ -139,10 +143,6 @@
    ],
    [
     "Blume Ventures",
-    4
-   ],
-   [
-    "Together Fund",
     4
    ]
   ]
@@ -240,12 +240,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 100,
-  "total_usd_mn": 1457.32,
+  "deal_count": 104,
+  "total_usd_mn": 1469.78,
   "top_rounds": [
    [
     "Undisclosed",
-    22
+    24
    ],
    [
     "Seed",
@@ -257,10 +257,14 @@
    ],
    [
     "Series A",
-    12
+    14
    ]
   ],
   "top_investors": [
+   [
+    "Sharrp Ventures",
+    4
+   ],
    [
     "V3 Ventures",
     4
@@ -274,10 +278,6 @@
     3
    ],
    [
-    "Sharrp Ventures",
-    3
-   ],
-   [
     "Stride Ventures",
     3
    ],
@@ -286,11 +286,11 @@
     3
    ],
    [
-    "Indian Angel Network (IAN)",
+    "Divisa Family Office",
     2
    ],
    [
-    "Unilever Ventures",
+    "Physis Capital",
     2
    ]
   ]
@@ -388,12 +388,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 50,
-  "total_usd_mn": 398.25,
+  "deal_count": 53,
+  "total_usd_mn": 430.02,
   "top_rounds": [
    [
     "Undisclosed",
-    12
+    14
    ],
    [
     "Seed",
@@ -405,7 +405,7 @@
    ],
    [
     "Series B",
-    6
+    7
    ]
   ],
   "top_investors": [
@@ -422,6 +422,10 @@
     3
    ],
    [
+    "Evolvence Equity Partners",
+    2
+   ],
+   [
     "OTP Ventures",
     2
    ],
@@ -435,10 +439,6 @@
    ],
    [
     "Pegasus Finvest",
-    2
-   ],
-   [
-    "Prime Venture Partners",
     2
    ]
   ]
@@ -536,12 +536,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 42,
-  "total_usd_mn": 5414.89,
+  "deal_count": 44,
+  "total_usd_mn": 5444.44,
   "top_rounds": [
    [
     "Undisclosed",
-    15
+    17
    ],
    [
     "Seed",
@@ -684,12 +684,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 127.72,
+  "deal_count": 15,
+  "total_usd_mn": 190.22,
   "top_rounds": [
    [
     "Undisclosed",
-    4
+    5
    ],
    [
     "Seed",
@@ -700,11 +700,15 @@
     2
    ],
    [
-    "Debt",
+    "Series C",
     1
    ]
   ],
   "top_investors": [
+   [
+    "L Catterton",
+    1
+   ],
    [
     "Madhu Kela",
     1
@@ -731,10 +735,6 @@
    ],
    [
     "AJVC",
-    1
-   ],
-   [
-    "Sharrp Ventures",
     1
    ]
   ]
@@ -980,12 +980,12 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 44,
-  "total_usd_mn": 622.58,
+  "deal_count": 46,
+  "total_usd_mn": 635.88,
   "top_rounds": [
    [
     "Undisclosed",
-    13
+    14
    ],
    [
     "Seed",
