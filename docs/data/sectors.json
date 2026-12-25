@@ -18,58 +18,58 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 69,
-  "total_usd_mn": 1878.56,
+  "deal_count": 107,
+  "total_usd_mn": 2521.37,
   "top_rounds": [
    [
     "Undisclosed",
-    29
+    36
    ],
    [
     "Series A",
-    9
-   ],
-   [
-    "Seed",
-    8
+    16
    ],
    [
     "Series B",
-    8
+    13
+   ],
+   [
+    "Seed",
+    11
    ]
   ],
   "top_investors": [
+   [
+    "Peak XV Partners",
+    7
+   ],
+   [
+    "Accel",
+    6
+   ],
+   [
+    "Elevation Capital",
+    5
+   ],
+   [
+    "Lightspeed",
+    5
+   ],
    [
     "Z47",
     5
    ],
    [
-    "Peak XV Partners",
+    "Blume Ventures",
     4
    ],
    [
-    "Lightspeed",
-    3
-   ],
-   [
-    "Elevation Capital",
-    2
-   ],
-   [
-    "Bessemer Venture Partners",
-    2
-   ],
-   [
-    "Accel",
-    2
-   ],
-   [
-    "Blume Ventures",
-    2
-   ],
-   [
     "FMO",
-    2
+    4
+   ],
+   [
+    "India",
+    3
    ]
   ]
  },
@@ -92,58 +92,58 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 176,
-  "total_usd_mn": 2356.92,
+  "deal_count": 268,
+  "total_usd_mn": 3046.49,
   "top_rounds": [
    [
     "Seed",
-    47
+    80
    ],
    [
     "Series A",
-    34
+    52
    ],
    [
     "Undisclosed",
-    29
+    46
    ],
    [
     "Pre-Seed",
-    23
+    32
    ]
   ],
   "top_investors": [
    [
     "Accel",
-    13
+    18
    ],
    [
     "Peak XV Partners",
+    10
+   ],
+   [
+    "IAN Alpha Fund",
     8
    ],
    [
-    "Speciale Invest",
-    5
-   ],
-   [
-    "3one4 Capital",
-    5
-   ],
-   [
-    "Shastra VC",
-    5
-   ],
-   [
     "Y Combinator",
-    4
+    7
    ],
    [
-    "Nexus Venture Partners",
-    4
+    "Kalaari Capital",
+    7
+   ],
+   [
+    "Speciale Invest",
+    6
    ],
    [
     "Blume Ventures",
-    4
+    6
+   ],
+   [
+    "3one4 Capital",
+    6
    ]
   ]
  },
@@ -166,27 +166,47 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 391.22,
+  "deal_count": 23,
+  "total_usd_mn": 474.25,
   "top_rounds": [
    [
     "Undisclosed",
-    5
+    7
+   ],
+   [
+    "Series A",
+    4
    ],
    [
     "Seed",
+    4
+   ],
+   [
+    "Series B",
     3
-   ],
-   [
-    "Pre-Seed",
-    2
-   ],
-   [
-    "Debt",
-    1
    ]
   ],
   "top_investors": [
+   [
+    "IndiaMART",
+    2
+   ],
+   [
+    "Mirae Asset Venture Investments (India)",
+    1
+   ],
+   [
+    "Jungle Ventures",
+    1
+   ],
+   [
+    "Aar EM Ventures",
+    1
+   ],
+   [
+    "Inflexor Ventures",
+    1
+   ],
    [
     "BlackSoil Capital",
     1
@@ -197,26 +217,6 @@
    ],
    [
     "TechU Ventures",
-    1
-   ],
-   [
-    "India SME Investments",
-    1
-   ],
-   [
-    "Abakkus",
-    1
-   ],
-   [
-    "Fireside Ventures",
-    1
-   ],
-   [
-    "Auxano Capital",
-    1
-   ],
-   [
-    "Inflection Point Ventures",
     1
    ]
   ]
@@ -240,58 +240,58 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 104,
-  "total_usd_mn": 1469.78,
+  "deal_count": 173,
+  "total_usd_mn": 1672.12,
   "top_rounds": [
    [
     "Undisclosed",
-    24
-   ],
-   [
-    "Seed",
-    20
-   ],
-   [
-    "Pre-Seed",
-    16
+    42
    ],
    [
     "Series A",
-    14
+    35
+   ],
+   [
+    "Seed",
+    30
+   ],
+   [
+    "Pre-Seed",
+    24
    ]
   ],
   "top_investors": [
    [
-    "Sharrp Ventures",
-    4
+    "Fireside Ventures",
+    9
    ],
    [
     "V3 Ventures",
-    4
+    7
+   ],
+   [
+    "Sharrp Ventures",
+    6
    ],
    [
     "Sauce",
+    6
+   ],
+   [
+    "OTP Ventures",
+    5
+   ],
+   [
+    "Inflection Point Ventures",
     4
    ],
    [
-    "Rebalance",
+    "Unilever Ventures",
     3
    ],
    [
-    "Stride Ventures",
+    "DSG Consumer Partners",
     3
-   ],
-   [
-    "Nexus Venture Partners",
-    3
-   ],
-   [
-    "Divisa Family Office",
-    2
-   ],
-   [
-    "Physis Capital",
-    2
    ]
   ]
  },
@@ -314,20 +314,20 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 12,
-  "total_usd_mn": 129.81,
+  "deal_count": 18,
+  "total_usd_mn": 246.64,
   "top_rounds": [
    [
-    "Pre-Seed",
-    3
+    "Series A",
+    6
    ],
    [
     "Undisclosed",
     3
    ],
    [
-    "Series A",
-    2
+    "Pre-Seed",
+    3
    ],
    [
     "Pre-Series A",
@@ -336,12 +336,16 @@
   ],
   "top_investors": [
    [
+    "Titan Capital",
+    2
+   ],
+   [
     "Peak XV Partners",
     2
    ],
    [
-    "Sauce",
-    1
+    "RTP Global",
+    2
    ],
    [
     "GVFL Prarambh Fund",
@@ -357,10 +361,6 @@
    ],
    [
     "Sauce VC",
-    1
-   ],
-   [
-    "Titan Capital",
     1
    ],
    [
@@ -388,33 +388,45 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 53,
-  "total_usd_mn": 430.02,
+  "deal_count": 85,
+  "total_usd_mn": 815.08,
   "top_rounds": [
    [
     "Undisclosed",
-    14
+    24
    ],
    [
     "Seed",
-    12
+    18
    ],
    [
     "Series A",
-    9
+    13
    ],
    [
     "Series B",
-    7
+    11
    ]
   ],
   "top_investors": [
+   [
+    "Blume Ventures",
+    3
+   ],
    [
     "Alkemi Growth Capital",
     3
    ],
    [
     "Singularity AMC",
+    3
+   ],
+   [
+    "Ashish Kacholia",
+    3
+   ],
+   [
+    "V3 Ventures",
     3
    ],
    [
@@ -427,18 +439,6 @@
    ],
    [
     "OTP Ventures",
-    2
-   ],
-   [
-    "Blume Ventures",
-    2
-   ],
-   [
-    "Sauce",
-    2
-   ],
-   [
-    "Pegasus Finvest",
     2
    ]
   ]
@@ -462,34 +462,34 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 74.19,
+  "deal_count": 20,
+  "total_usd_mn": 133.57,
   "top_rounds": [
    [
-    "Pre-Seed",
+    "Undisclosed",
+    4
+   ],
+   [
+    "Series A",
     3
    ],
    [
-    "Debt",
-    2
-   ],
-   [
-    "Bridge",
-    2
-   ],
-   [
     "Seed",
-    2
+    3
+   ],
+   [
+    "Pre-Seed",
+    3
    ]
   ],
   "top_investors": [
    [
     "Dharana Capital",
-    2
+    1
    ],
    [
     "Elevation Capital",
-    2
+    1
    ],
    [
     "ABP Education",
@@ -536,30 +536,38 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 44,
-  "total_usd_mn": 5444.44,
+  "deal_count": 74,
+  "total_usd_mn": 1673.28,
   "top_rounds": [
    [
     "Undisclosed",
-    17
+    21
    ],
    [
     "Seed",
-    7
+    13
    ],
    [
     "Pre-Series A",
-    5
+    10
    ],
    [
     "Debt",
-    4
+    7
    ]
   ],
   "top_investors": [
    [
     "Transition VC",
-    2
+    5
+   ],
+   [
+    "Avaana Capital",
+    3
+   ],
+   [
+    "Accel",
+    3
    ],
    [
     "Transition Venture Capital",
@@ -579,14 +587,6 @@
    ],
    [
     "Mankind Pharma Family Office",
-    2
-   ],
-   [
-    "Excel Industries Family Office",
-    2
-   ],
-   [
-    "Lightspeed",
     2
    ]
   ]
@@ -610,41 +610,33 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 13,
-  "total_usd_mn": 479.74,
+  "deal_count": 24,
+  "total_usd_mn": 625.15,
   "top_rounds": [
    [
     "Undisclosed",
-    3
+    8
    ],
    [
-    "Pre-Seed",
-    2
+    "Series A",
+    5
    ],
    [
     "Seed",
-    2
+    3
    ],
    [
-    "Series B",
-    1
+    "Pre-Series A",
+    3
    ]
   ],
   "top_investors": [
    [
     "Accel",
-    2
+    4
    ],
    [
-    "Antler India",
-    1
-   ],
-   [
-    "Yashin Mahadevia",
-    1
-   ],
-   [
-    "Parth Modwadhia",
+    "Sofina",
     1
    ],
    [
@@ -661,6 +653,14 @@
    ],
    [
     "Info Edge Ventures",
+    1
+   ],
+   [
+    "Deepinder Goyal",
+    1
+   ],
+   [
+    "Three Words Capital",
     1
    ]
   ]
@@ -684,27 +684,39 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 15,
-  "total_usd_mn": 190.22,
+  "deal_count": 23,
+  "total_usd_mn": 350.41,
   "top_rounds": [
    [
     "Undisclosed",
-    5
+    6
    ],
    [
     "Seed",
+    4
+   ],
+   [
+    "Pre-Seed",
     3
    ],
    [
-    "Series A",
-    2
-   ],
-   [
-    "Series C",
-    1
+    "Series B",
+    3
    ]
   ],
   "top_investors": [
+   [
+    "Bain Capital Ventures",
+    2
+   ],
+   [
+    "Inflection Point Ventures",
+    2
+   ],
+   [
+    "3one4 Capital",
+    2
+   ],
    [
     "L Catterton",
     1
@@ -723,18 +735,6 @@
    ],
    [
     "ChrysCapital",
-    1
-   ],
-   [
-    "Nexus Venture Partners",
-    1
-   ],
-   [
-    "Titan Capital",
-    1
-   ],
-   [
-    "AJVC",
     1
    ]
   ]
@@ -758,29 +758,33 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 17,
-  "total_usd_mn": 188.79,
+  "deal_count": 30,
+  "total_usd_mn": 341.82,
   "top_rounds": [
    [
     "Undisclosed",
-    5
+    10
    ],
    [
     "Series B",
-    5
+    6
    ],
    [
     "Pre-Series A",
-    2
+    5
    ],
    [
-    "Series C",
-    1
+    "Series A",
+    2
    ]
   ],
   "top_investors": [
    [
     "Titan Capital",
+    2
+   ],
+   [
+    "Unicorn India Ventures",
     2
    ],
    [
@@ -806,10 +810,6 @@
    [
     "Z47 also participated in the round",
     1
-   ],
-   [
-    "DSG Consumer Partners",
-    1
    ]
   ]
  },
@@ -832,27 +832,31 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 15,
-  "total_usd_mn": 223.45,
+  "deal_count": 23,
+  "total_usd_mn": 270.37,
   "top_rounds": [
    [
     "Seed",
+    6
+   ],
+   [
+    "Pre-Seed",
     5
    ],
    [
     "Undisclosed",
-    3
-   ],
-   [
-    "Pre-Seed",
-    3
+    4
    ],
    [
     "Pre-Series A",
-    1
+    3
    ]
   ],
   "top_investors": [
+   [
+    "Centre Court Capital",
+    2
+   ],
    [
     "Premji Invest",
     1
@@ -880,10 +884,6 @@
    [
     "Stellaris",
     1
-   ],
-   [
-    "General Catalyst",
-    1
    ]
   ]
  },
@@ -906,33 +906,45 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 10,
-  "total_usd_mn": 189.69,
+  "deal_count": 21,
+  "total_usd_mn": 611.84,
   "top_rounds": [
    [
     "Undisclosed",
-    4
+    11
    ],
    [
     "Seed",
-    2
-   ],
-   [
-    "Debt",
-    2
+    4
    ],
    [
     "Series A",
-    1
+    2
+   ],
+   [
+    "Pre-Series A",
+    2
    ]
   ],
   "top_investors": [
+   [
+    "Accel",
+    3
+   ],
+   [
+    "Lightspeed",
+    3
+   ],
    [
     "Co-Founder",
     2
    ],
    [
     "Sparrow Capital",
+    2
+   ],
+   [
+    "Bessemer Venture Partners",
     2
    ],
    [
@@ -945,18 +957,6 @@
    ],
    [
     "CEO of Broadway",
-    1
-   ],
-   [
-    "Maitreya Wagh",
-    1
-   ],
-   [
-    "CEO of Bolna AI",
-    1
-   ],
-   [
-    "Accel",
     1
    ]
   ]
@@ -980,57 +980,57 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 46,
-  "total_usd_mn": 635.88,
+  "deal_count": 74,
+  "total_usd_mn": 893.02,
   "top_rounds": [
    [
     "Undisclosed",
-    14
+    21
    ],
    [
     "Seed",
-    10
+    18
    ],
    [
     "Series A",
-    6
+    12
    ],
    [
-    "Series B",
-    6
+    "Pre-Series A",
+    8
    ]
   ],
   "top_investors": [
+   [
+    "Blume Ventures",
+    4
+   ],
+   [
+    "Fireside Ventures",
+    4
+   ],
+   [
+    "Omnivore",
+    3
+   ],
+   [
+    "Peer Capital",
+    3
+   ],
+   [
+    "35North Ventures",
+    2
+   ],
+   [
+    "Navam Capital",
+    2
+   ],
    [
     "Rainmatter",
     2
    ],
    [
-    "Omnivore",
-    2
-   ],
-   [
-    "Avaana Capital",
-    2
-   ],
-   [
-    "Blume Ventures",
-    2
-   ],
-   [
-    "Fireside Ventures",
-    2
-   ],
-   [
-    "Skegen Asset Management",
-    2
-   ],
-   [
-    "GJNX Ventures",
-    2
-   ],
-   [
-    "IvyCap Ventures",
+    "Antler India",
     2
    ]
   ]
@@ -1054,16 +1054,16 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 5,
-  "total_usd_mn": 31.86,
+  "deal_count": 9,
+  "total_usd_mn": 99.11,
   "top_rounds": [
    [
-    "Seed",
-    1
+    "Series B",
+    3
    ],
    [
-    "Pre-Series A",
-    1
+    "Seed",
+    2
    ],
    [
     "Debt",
@@ -1076,8 +1076,8 @@
   ],
   "top_investors": [
    [
-    "Trifecta Capital",
-    2
+    "IndiaQuotient",
+    1
    ],
    [
     "Kairon Capital",
@@ -1096,15 +1096,15 @@
     1
    ],
    [
+    "Trifecta Capital",
+    1
+   ],
+   [
     "Leo Capital",
     1
    ],
    [
     "The Ventures",
-    1
-   ],
-   [
-    "Hashed",
     1
    ]
   ]
@@ -1128,8 +1128,8 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 4,
-  "total_usd_mn": 16.99,
+  "deal_count": 5,
+  "total_usd_mn": 19.49,
   "top_rounds": [
    [
     "Pre-Seed",
@@ -1141,6 +1141,10 @@
    ],
    [
     "Series B",
+    1
+   ],
+   [
+    "Undisclosed",
     1
    ]
   ],
@@ -1192,15 +1196,19 @@
   "funding_pulse": "",
   "source": "seed",
   "generated_at": "2026-10-29T00:00:00+00:00",
-  "deal_count": 2,
-  "total_usd_mn": 3.04,
+  "deal_count": 3,
+  "total_usd_mn": 52.59,
   "top_rounds": [
    [
-    "Undisclosed",
+    "Pre-Series A",
     1
    ],
    [
-    "Pre-Series A",
+    "Series A",
+    1
+   ],
+   [
+    "Series C",
     1
    ]
   ],

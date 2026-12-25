@@ -46,7 +46,21 @@ def iso_week(date_str):
     return f"{y}-W{w:02d}"
 
 
-def crawl_source(source, start, end, processed, max_pages):
+def fetch_cached(client, url, cache_dir):
+    """GET an article, reusing a local copy when --cache-dir is set (lets re-extraction skip refetching)."""
+    if not cache_dir:
+        return client.get(url)
+    path = Path(cache_dir) / (hashlib.sha1(url.encode()).hexdigest() + ".html")
+    if path.exists():
+        return path.read_text()
+    html = client.get(url)
+    if html:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(html)
+    return html
+
+
+def crawl_source(source, start, end, processed, max_pages, cache_dir=None):
     """Discover candidates and fetch+parse the ones not processed before."""
     cands = source.discover(start, end, max_pages=max_pages)
     log.info("%s: %d candidate URLs via %s", source.name, len(cands), dict(source.channels))
@@ -54,7 +68,7 @@ def crawl_source(source, start, end, processed, max_pages):
     for url, meta in sorted(cands.items()):
         if url in processed:
             continue
-        html = source.client.get(url)
+        html = fetch_cached(source.client, url, cache_dir)
         if not html:
             arts.append({"url": url, "error": "fetch_failed", "lastmod": meta["lastmod"]})
             continue
@@ -140,6 +154,7 @@ def main():
     ap.add_argument("--sources", default="viestories,yourstory")
     ap.add_argument("--reprocess", action="store_true", help="ignore the processed-URL cache")
     ap.add_argument("--refresh-insights", action="store_true")
+    ap.add_argument("--cache-dir", help="keep fetched article HTML here and reuse it on later runs")
     ap.add_argument("--workers", type=int, default=8, help="parallel AI extraction calls")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -174,7 +189,7 @@ def main():
     classes = {"viestories": VieStories, "yourstory": YourStory}
     sources = [classes[s](PoliteClient()) for s in args.sources.split(",")]
     with ThreadPoolExecutor(len(sources)) as pool:  # one polite crawler per host, in parallel
-        results = list(pool.map(lambda s: crawl_source(s, start, end, skip, args.max_pages), sources))
+        results = list(pool.map(lambda s: crawl_source(s, start, end, skip, args.max_pages, args.cache_dir), sources))
 
     extract = make_extractor()
     run_stats = {"started": now.isoformat(), "window": [start.date().isoformat(), end.date().isoformat()],

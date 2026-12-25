@@ -200,3 +200,42 @@ def test_deals_led_by_funds_kept():
     x = heuristic_extract({"url": "https://viestories.com/funding-alert/onto-raises-1-mn-led-by-stargazer-fund-12759698",
                            "title": "Travel Platform Onto Raises $1 Mn in Pre-Seed Round Led By Stargazer Fund", "description": "", "body": ""})
     assert x["company"] == "Onto" and x["lead_investors"] == ["Stargazer Fund"]
+
+
+def test_round_from_full_article():
+    from scraper.sectors import classify_round
+    # headline has no round; the body names it, and older/planned rounds are ignored
+    body = ("Bengaluru-based Acme has raised Rs 12 crore in funding led by Blume Ventures. "
+            "The round is part of its pre-Series A, the company said. "
+            "Acme had raised a seed round in 2024 from Antler. It plans to raise a Series A next year.")
+    assert classify_round("Acme raises Rs 12 Cr", "", body) == "Pre-Series A"
+    # equity + debt together resolves to the equity round
+    body = "Zed has raised $8 million in its Series A round, comprising equity and venture debt from Alteria Capital."
+    assert classify_round("Zed raises $8 Mn", "", body) == "Series A"
+    assert classify_round("Kred secures Rs 50 Cr in venture debt from Stride", "", "") == "Debt"
+    assert classify_round("Agro startup gets grant", "", "It received a grant under the Startup India Seed Fund Scheme.") == "Grant"
+    assert classify_round("X raises funds", "", "X counts Antler and seed fund Java Capital among investors.") == "Undisclosed"
+    assert classify_round("Y raises $2 Mn in angel round", "", "") == "Angel"
+    assert classify_round("Z raises Rs 400 Cr in pre-IPO round", "", "") == "Pre-IPO"
+    assert classify_round("W raises Series A1 funding", "", "") == "Series A"
+    assert classify_round("Varaha raises $20M in Series B led by WestBridge Capital", "", "") == "Series B"
+    assert classify_round("Inamo raises $8 Mn", "", "The funding consists of $6 million in equity and $2 million as venture debt.") == "Undisclosed"
+    assert classify_round("Dialflo raises Rs 1.7 Cr", "", "It issued Series Seed CCPS to raise capital.") == "Seed"
+    assert classify_round("Retention awards", "", "The retention grants vest quarterly.") == "Undisclosed"
+
+
+def test_read_also_links_dropped():
+    html = ("<html><body><article><p>Dialflo has raised Rs 1.7 crore in its first funding round, led by AJVC and angel investors.</p>"
+            "<p>Read Also - <a href='x'>Piston raises $15 Mn in Series A led by FPV Ventures</a></p></article></body></html>")
+    assert "Series A" not in parse_article(html, "u")["body"]
+
+
+def test_round_ignores_other_companies_and_dated_history():
+    from scraper.sectors import classify_round
+    body = ("Cyient Semiconductors has raised $10 million from GlobalFoundries. "
+            "In February, Bengaluru-based C2i Semiconductors raised $15 million in a Series A round led by Peak XV Partners.")
+    assert classify_round("Cyient Semiconductors bags $10M", "", body, company="Cyient Semiconductors") == "Undisclosed"
+    body = "GIVA has raised $100 million. The latest investment follows GIVA's Rs 530 crore Series C round in June 2025."
+    assert classify_round("GIVA raises $100 Mn", "", body, company="GIVA") == "Undisclosed"
+    body = "Quanfluence has raised $10 million. Pi Ventures returned after leading Quanfluence's 2024 seed round."
+    assert classify_round("Quanfluence raises $10M", "", body, company="Quanfluence") == "Undisclosed"

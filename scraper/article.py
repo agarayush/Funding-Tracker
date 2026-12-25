@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 from .sitemaps import parse_dt
 
 BOILERPLATE = re.compile(
-    r"(subscribe|newsletter|follow us|also read|read more|download the app|sign up|"
+    r"(subscribe|newsletter|follow us|also read|read also|read more|download the app|sign up|"
     r"click here|join our|whatsapp|telegram|copyright|all rights reserved)",
     re.I,
 )

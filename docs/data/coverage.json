@@ -2,14 +2,14 @@
  "weeks": {
   "2026-W52": {
    "viestories": {
-    "articles": 3,
-    "deals": 2,
-    "rejected": 1
+    "articles": 11,
+    "deals": 9,
+    "rejected": 2
    },
    "yourstory": {
-    "articles": 2,
-    "deals": 0,
-    "rejected": 2
+    "articles": 19,
+    "deals": 7,
+    "rejected": 12
    }
   },
   "2026-W51": {
@@ -32,8 +32,8 @@
    },
    "yourstory": {
     "articles": 36,
-    "deals": 14,
-    "rejected": 22
+    "deals": 13,
+    "rejected": 23
    }
   },
   "2026-W49": {
@@ -44,8 +44,8 @@
    },
    "yourstory": {
     "articles": 27,
-    "deals": 11,
-    "rejected": 16
+    "deals": 10,
+    "rejected": 17
    }
   },
   "2026-W48": {
@@ -68,8 +68,8 @@
    },
    "yourstory": {
     "articles": 34,
-    "deals": 18,
-    "rejected": 16
+    "deals": 16,
+    "rejected": 18
    }
   },
   "2026-W46": {
@@ -80,8 +80,8 @@
    },
    "yourstory": {
     "articles": 13,
-    "deals": 3,
-    "rejected": 10
+    "deals": 2,
+    "rejected": 11
    }
   },
   "2026-W45": {
@@ -103,9 +103,9 @@
     "rejected": 7
    },
    "yourstory": {
-    "articles": 22,
+    "articles": 24,
     "deals": 10,
-    "rejected": 12
+    "rejected": 14
    }
   },
   "2026-W43": {
@@ -123,8 +123,8 @@
   "2026-W42": {
    "viestories": {
     "articles": 25,
-    "deals": 19,
-    "rejected": 6
+    "deals": 18,
+    "rejected": 7
    },
    "yourstory": {
     "articles": 10,
@@ -135,20 +135,20 @@
   "2026-W41": {
    "viestories": {
     "articles": 26,
-    "deals": 22,
-    "rejected": 4
+    "deals": 21,
+    "rejected": 5
    },
    "yourstory": {
     "articles": 24,
-    "deals": 12,
-    "rejected": 12
+    "deals": 9,
+    "rejected": 15
    }
   },
   "2026-W40": {
    "viestories": {
     "articles": 25,
-    "deals": 16,
-    "rejected": 9
+    "deals": 15,
+    "rejected": 10
    },
    "yourstory": {
     "articles": 21,
@@ -164,8 +164,8 @@
    },
    "yourstory": {
     "articles": 19,
-    "deals": 7,
-    "rejected": 12
+    "deals": 6,
+    "rejected": 13
    }
   },
   "2026-W38": {
@@ -176,15 +176,15 @@
    },
    "yourstory": {
     "articles": 17,
-    "deals": 4,
-    "rejected": 13
+    "deals": 3,
+    "rejected": 14
    }
   },
   "2026-W37": {
    "viestories": {
     "articles": 25,
-    "deals": 22,
-    "rejected": 3
+    "deals": 21,
+    "rejected": 4
    },
    "yourstory": {
     "articles": 21,
@@ -195,8 +195,8 @@
   "2026-W36": {
    "viestories": {
     "articles": 33,
-    "deals": 20,
-    "rejected": 13
+    "deals": 19,
+    "rejected": 14
    },
    "yourstory": {
     "articles": 18,
@@ -207,13 +207,13 @@
   "2026-W35": {
    "viestories": {
     "articles": 24,
-    "deals": 18,
-    "rejected": 6
+    "deals": 17,
+    "rejected": 7
    },
    "yourstory": {
     "articles": 25,
-    "deals": 13,
-    "rejected": 12
+    "deals": 12,
+    "rejected": 13
    }
   },
   "2026-W34": {
@@ -243,8 +243,8 @@
   "2026-W32": {
    "viestories": {
     "articles": 23,
-    "deals": 19,
-    "rejected": 4
+    "deals": 18,
+    "rejected": 5
    },
    "yourstory": {
     "articles": 24,
@@ -272,20 +272,20 @@
    },
    "yourstory": {
     "articles": 13,
-    "deals": 5,
-    "rejected": 8
+    "deals": 4,
+    "rejected": 9
    }
   },
   "2026-W29": {
    "viestories": {
     "articles": 25,
-    "deals": 18,
-    "rejected": 7
+    "deals": 17,
+    "rejected": 8
    },
    "yourstory": {
     "articles": 20,
-    "deals": 14,
-    "rejected": 6
+    "deals": 12,
+    "rejected": 8
    }
   },
   "2026-W28": {
@@ -314,14 +314,14 @@
   },
   "2026-W26": {
    "viestories": {
-    "articles": 2,
-    "deals": 1,
+    "articles": 3,
+    "deals": 2,
     "rejected": 1
    },
    "yourstory": {
-    "articles": 9,
+    "articles": 10,
     "deals": 4,
-    "rejected": 5
+    "rejected": 6
    }
   },
   "2026-W25": {
@@ -356,20 +356,20 @@
    },
    "yourstory": {
     "articles": 11,
-    "deals": 9,
-    "rejected": 2
+    "deals": 7,
+    "rejected": 4
    }
   },
   "2026-W22": {
    "viestories": {
     "articles": 21,
-    "deals": 13,
-    "rejected": 8
+    "deals": 12,
+    "rejected": 9
    },
    "yourstory": {
     "articles": 19,
-    "deals": 6,
-    "rejected": 13
+    "deals": 5,
+    "rejected": 14
    }
   },
   "2026-W21": {
@@ -387,8 +387,8 @@
   "2026-W20": {
    "viestories": {
     "articles": 26,
-    "deals": 15,
-    "rejected": 11
+    "deals": 14,
+    "rejected": 12
    },
    "yourstory": {
     "articles": 13,
@@ -398,14 +398,230 @@
   },
   "2026-W19": {
    "viestories": {
+    "articles": 26,
+    "deals": 19,
+    "rejected": 7
+   },
+   "yourstory": {
+    "articles": 11,
+    "deals": 6,
+    "rejected": 5
+   }
+  },
+  "2026-W18": {
+   "viestories": {
+    "articles": 23,
+    "deals": 19,
+    "rejected": 4
+   },
+   "yourstory": {
     "articles": 15,
-    "deals": 12,
-    "rejected": 3
+    "deals": 8,
+    "rejected": 7
+   }
+  },
+  "2026-W17": {
+   "viestories": {
+    "articles": 18,
+    "deals": 14,
+    "rejected": 4
    },
    "yourstory": {
     "articles": 8,
     "deals": 4,
     "rejected": 4
+   }
+  },
+  "2026-W16": {
+   "viestories": {
+    "articles": 16,
+    "deals": 14,
+    "rejected": 2
+   },
+   "yourstory": {
+    "articles": 9,
+    "deals": 4,
+    "rejected": 5
+   }
+  },
+  "2026-W15": {
+   "viestories": {
+    "articles": 28,
+    "deals": 22,
+    "rejected": 6
+   },
+   "yourstory": {
+    "articles": 12,
+    "deals": 7,
+    "rejected": 5
+   }
+  },
+  "2026-W14": {
+   "viestories": {
+    "articles": 25,
+    "deals": 18,
+    "rejected": 7
+   },
+   "yourstory": {
+    "articles": 10,
+    "deals": 4,
+    "rejected": 6
+   }
+  },
+  "2026-W13": {
+   "viestories": {
+    "articles": 29,
+    "deals": 23,
+    "rejected": 6
+   },
+   "yourstory": {
+    "articles": 17,
+    "deals": 11,
+    "rejected": 6
+   }
+  },
+  "2026-W12": {
+   "viestories": {
+    "articles": 31,
+    "deals": 26,
+    "rejected": 5
+   },
+   "yourstory": {
+    "articles": 15,
+    "deals": 11,
+    "rejected": 4
+   }
+  },
+  "2026-W11": {
+   "viestories": {
+    "articles": 25,
+    "deals": 23,
+    "rejected": 2
+   },
+   "yourstory": {
+    "articles": 15,
+    "deals": 10,
+    "rejected": 5
+   }
+  },
+  "2026-W10": {
+   "viestories": {
+    "articles": 14,
+    "deals": 12,
+    "rejected": 2
+   },
+   "yourstory": {
+    "articles": 11,
+    "deals": 5,
+    "rejected": 6
+   }
+  },
+  "2026-W09": {
+   "viestories": {
+    "articles": 31,
+    "deals": 25,
+    "rejected": 6
+   },
+   "yourstory": {
+    "articles": 16,
+    "deals": 10,
+    "rejected": 6
+   }
+  },
+  "2026-W08": {
+   "viestories": {
+    "articles": 30,
+    "deals": 17,
+    "rejected": 13
+   },
+   "yourstory": {
+    "articles": 19,
+    "deals": 9,
+    "rejected": 10
+   }
+  },
+  "2026-W07": {
+   "viestories": {
+    "articles": 32,
+    "deals": 27,
+    "rejected": 5
+   },
+   "yourstory": {
+    "articles": 23,
+    "deals": 11,
+    "rejected": 12
+   }
+  },
+  "2026-W06": {
+   "viestories": {
+    "articles": 21,
+    "deals": 17,
+    "rejected": 4
+   },
+   "yourstory": {
+    "articles": 21,
+    "deals": 8,
+    "rejected": 13
+   }
+  },
+  "2026-W05": {
+   "viestories": {
+    "articles": 21,
+    "deals": 18,
+    "rejected": 3
+   },
+   "yourstory": {
+    "articles": 20,
+    "deals": 5,
+    "rejected": 15
+   }
+  },
+  "2026-W04": {
+   "viestories": {
+    "articles": 36,
+    "deals": 31,
+    "rejected": 5
+   },
+   "yourstory": {
+    "articles": 27,
+    "deals": 12,
+    "rejected": 15
+   }
+  },
+  "2026-W03": {
+   "viestories": {
+    "articles": 24,
+    "deals": 19,
+    "rejected": 5
+   },
+   "yourstory": {
+    "articles": 23,
+    "deals": 8,
+    "rejected": 15
+   }
+  },
+  "2026-W02": {
+   "viestories": {
+    "articles": 21,
+    "deals": 18,
+    "rejected": 3
+   },
+   "yourstory": {
+    "articles": 11,
+    "deals": 6,
+    "rejected": 5
+   }
+  },
+  "2026-W01": {
+   "viestories": {
+    "articles": 3,
+    "deals": 3,
+    "rejected": 0
+   },
+   "yourstory": {
+    "articles": 5,
+    "deals": 2,
+    "rejected": 3
    }
   }
  },
@@ -1222,6 +1438,65 @@
    },
    "new_deals": 23,
    "total_deals": 611
+  },
+  {
+   "started": "2026-12-25T10:56:55.768002+00:00",
+   "window": [
+    "2025-12-31",
+    "2026-12-25"
+   ],
+   "extraction": "rules",
+   "sources": {
+    "viestories": {
+     "candidates": 1169,
+     "new_urls": 1170,
+     "channels": {
+      "daily_sitemap": 1169,
+      "news_sitemap": 5,
+      "rss": 7,
+      "listing": 183
+     },
+     "deals": 863,
+     "unparsed": 291,
+     "not_indian": 16,
+     "http": {
+      "requests": 328,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    },
+    "yourstory": {
+     "candidates": 975,
+     "new_urls": 926,
+     "channels": {
+      "sitemap": 975,
+      "news_sitemap": 8,
+      "rss": 1,
+      "funding_listing": 11
+     },
+     "deals": 406,
+     "unparsed": 517,
+     "not_indian": 3,
+     "http": {
+      "requests": 307,
+      "errors": 0,
+      "robots_blocked": 0
+     }
+    }
+   },
+   "fill_rates": {
+    "company_brief": 0.998,
+    "sub_sector": 0.391,
+    "amount_usd_mn": 0.965,
+    "lead_investors": 0.798,
+    "investors": 0.498,
+    "city": 0.666,
+    "use_of_funds": 0.815,
+    "round_known": 0.75,
+    "sector_known": 0.997
+   },
+   "new_deals": 980,
+   "total_deals": 980
   }
  ]
 }
