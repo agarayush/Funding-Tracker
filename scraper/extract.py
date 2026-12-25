@@ -9,7 +9,7 @@ import logging
 import os
 import re
 
-from .sectors import ROUNDS, SECTORS, classify, normalize_round
+from .sectors import ROUNDS, SECTORS, classify, classify_round
 
 log = logging.getLogger(__name__)
 
@@ -112,7 +112,7 @@ NON_DEAL_RX = re.compile(
     r"\b(report|tracxn|data shows|funding (?:fell|rose|dips|drops|jumps)|in h[12]\b|quarter|q[1-4]\b|"
     r"for (?:its |a |the )?(?:[\w-]+ ){0,4}fund\b|fund[- ](?:i|ii|iii|iv|v|vi)\b|corpus|first close|final close|"
     r"fund[- ](?:[ivx]{1,4}|\d)\b|closes? .*\bfund|launch(?:es|ed)? .*\bfund|sells|sold|board nod|to invest|licen[cs]e|"
-    r"pli|incentives?|subsidy|government|ministry|announces?(?! (?:\S+ ){0,3}(?:funding|round|fundraise|seed|series))|ipo|acquires|acquisition|merger)\b", re.I)
+    r"pli|incentives?|subsidy|government|ministry|announces?(?! (?:\S+ ){0,3}(?:funding|round|fundraise|seed|series))|(?<!pre-)(?<!pre )ipo|qip|rights issue|drhp|profit|revenue|exits?|bulk deal|notice|from (?:domestic )?lps|vc funding|private credit|plans? .{0,40}investment|(?:cr|crore|mn|million|bn|billion) fund|pledges?|stock awards?|irr|hackathon|order from|regulatory approval|to acquire|acquires|acquisition|merger)\b", re.I)
 GENERIC_COMPANY_RX = re.compile(
     r"\b(sector|companies|startups|industry|ecosystem|government|ministry|investors|founders|"
     r"report|market|state|india’s|india's|indian)\b|^(?:ai|india|it|this|the)$", re.I)
@@ -146,10 +146,12 @@ def heuristic_extract(art):
     amount_text, usd, inr = parse_amount(rest)
     if not amount_text:
         amount_text, usd, inr = parse_amount(deal_sentence or opening[:1500])
+        if usd and usd >= 1000:  # a $1B+ figure found only in the body is a market size, not the cheque
+            amount_text, usd, inr = None, None, None
+    if usd and usd >= 10000:  # no Indian private round is this large: a global AI lab or similar
+        return None
 
-    round_name = normalize_round(rest)
-    if round_name == "Undisclosed":
-        round_name = normalize_round(" ".join([deal_sentence] + [s for s in sentences[:8] if re.search(r"\bround\b", s, re.I)][:2]))
+    round_name = classify_round(title, desc_meta, body, deal_sentence, company)
 
     leads, others = [], []
     lm = re.search(r"led by\s+(.+?)(?:[.;]|$)", rest, re.I) or re.search(r"led by\s+(.+?)(?:[.;]|$)", deal_sentence, re.I) \
@@ -234,7 +236,12 @@ SCHEMA = {
         "company_brief": {"type": "string", "description": "1-2 sentences: what the company does, who it serves, founding year/founders if stated."},
         "sector": {"type": "string", "enum": list(SECTORS)},
         "sub_sector": {"type": "string", "description": "A short niche label, e.g. 'B2B lending', 'GenAI dev tools'."},
-        "round": {"type": "string", "enum": ROUNDS},
+        "round": {"type": "string", "enum": ROUNDS, "description": "The round being announced in this article (not earlier or planned rounds). "
+                  "Use the article's own label: Angel, Pre-Seed, Seed (incl. seed extension), Pre-Series A, Series A (incl. A1/A2/extension), and so on; "
+                  "Series E or later -> Series E+. Bridge for a bridge round between priced rounds; Debt for venture debt, NCDs, loans or credit lines "
+                  "with no equity; Grant for non-dilutive grants (BIRAC, Startup India Seed Fund Scheme, etc.); Strategic for a corporate's "
+                  "strategic investment with no round label. If equity and debt are raised together, give the equity round. "
+                  "Undisclosed only if the article gives no round anywhere."},
         "amount_text": {"type": "string", "description": "Amount as written in the article, e.g. '$15 million' or 'Rs 70 crore'. 'Undisclosed' if not stated."},
         "amount_usd_mn": {"type": ["number", "null"], "description": f"Amount in USD millions (convert INR at {USD_INR} INR/USD). null if undisclosed."},
         "amount_inr_cr": {"type": ["number", "null"], "description": "Amount in INR crore. null if undisclosed."},
@@ -252,6 +259,8 @@ SCHEMA = {
 PROMPT = """You are building an Indian startup funding tracker. Read this news article and extract the deal.
 Use only facts stated in the article; leave strings empty (or null amounts) when not stated.
 If the article covers several deals or is a roundup, set is_funding_round to false.
+Read the whole article before choosing the round: headlines often omit it while the body names it
+("...as part of its pre-Series A round"). Ignore rounds the article mentions only as history or plans.
 
 URL: {url}
 Published: {published}
@@ -294,7 +303,7 @@ class LLMExtractor:
         return json.loads(text)
 
     def extract(self, art):
-        prompt = PROMPT.format(body=art["body"][:8000] or art.get("description", ""), **{
+        prompt = PROMPT.format(body=art["body"][:16000] or art.get("description", ""), **{
             k: art.get(k) or "" for k in ("url", "published", "title", "description")})
         data = self.generate_json(prompt, SCHEMA)
         data["extraction"] = "ai"

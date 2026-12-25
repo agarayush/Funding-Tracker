@@ -279,7 +279,7 @@
     Object.assign(state, { deals, sectors, coverage });
     if (st.updated) $("#updated").textContent = `Last updated ${new Date(st.updated).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}.`;
     fillSelect($("#f-sector"), [...new Set(deals.map((d) => d.sector))].sort());
-    const order = ["Pre-Seed", "Seed", "Pre-Series A", "Series A", "Pre-Series B", "Series B", "Pre-Series C", "Series C", "Series D", "Series E+", "Bridge", "Debt", "Grant", "Strategic", "Undisclosed"];
+    const order = ["Angel", "Pre-Seed", "Seed", "Pre-Series A", "Series A", "Pre-Series B", "Series B", "Pre-Series C", "Series C", "Series D", "Series E+", "Pre-IPO", "Bridge", "Debt", "Grant", "Strategic", "Undisclosed"];
     fillSelect($("#f-round"), order.filter((r) => deals.some((d) => d.round === r)));
 
     ["#q", "#f-sector", "#f-round", "#f-source", "#f-from", "#f-to", "#f-size"].forEach((s) => $(s).addEventListener("input", applyFilters));
